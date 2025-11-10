@@ -1,0 +1,92 @@
+0000.025 () Opened log file at time: Mon, 10 Nov 2025 13:55:01 +0000 on http://localhost:10004
+0000.026 () UpdraftPlus WordPress backup plugin (https://updraftplus.com): 1.25.7 WP: 6.8.3 PHP: 8.2.27 (cgi-fcgi, Windows NT TOBYLING-COMPUT 10.0 build 19045 (Windows 10) AMD64) MySQL: 8.0.35 (max packet size=1073741824) WPLANG: en_US Server: nginx/1.26.1 safe_mode: 0 max_execution_time: 900 memory_limit: 2048M (used: 10.3M | 12M) multisite: N openssl: OpenSSL 3.0.15 3 Sep 2024 mcrypt: N LANG:  WP Proxy: disabled ZipArchive::addFile: Y
+0000.026 () Free space on disk containing Updraft's temporary directory: 20366.5 MB
+0000.048 () Restore setup, now closing connection and starting restore over AJAX.
+0000.012 () Opened log file at time: Mon, 10 Nov 2025 13:55:02 +0000 on http://localhost:10004
+0000.012 () UpdraftPlus WordPress backup plugin (https://updraftplus.com): 1.25.7 WP: 6.8.3 PHP: 8.2.27 (cgi-fcgi, Windows NT TOBYLING-COMPUT 10.0 build 19045 (Windows 10) AMD64) MySQL: 8.0.35 (max packet size=1073741824) WPLANG: en_US Server: nginx/1.26.1 safe_mode: 0 max_execution_time: 900 memory_limit: 512M (used: 8.4M | 10M) multisite: N openssl: OpenSSL 3.0.15 3 Sep 2024 mcrypt: N LANG:  WP Proxy: disabled ZipArchive::addFile: Y
+0000.013 () Free space on disk containing Updraft's temporary directory: 20366.5 MB
+0000.014 () Ensuring WP_Filesystem is setup for a restore
+0000.017 () WP_Filesystem is setup and ready for a restore
+0000.028 () Restore job started. Entities to restore: plugins, themes, uploads, mu-plugins. Restore options: {"updraft_encryptionphrase":"","updraft_restorer_wpcore_includewpconfig":false,"updraft_incremental_restore_point":-1}
+0000.036 () PHP event: code E_WARNING: mkdir(): File exists (line 558, C:\Users\Tobyling\Local Sites\doublegracewebcom\app\public\wp-admin\includes\class-wp-filesystem-direct.php)
+0000.060 () Will not delete any archives after unpacking them, because there was no cloud storage for this backup
+0000.068 () Entity: mu-plugins
+0000.068 () restore_backup(backup_file=backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-mu-plugins.zip, type=mu-plugins, info=a:2:{s:4:"path";s:80:"C:\Users\Tobyling\Local Sites\doublegracewebcom\app\public/wp-content/mu-plugins";s:11:"description";s:16:"Must-use plugins";}, last_one=)
+0000.069 () Unpacking backup... (backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-mu-plugins.zip, 0 MB)
+0000.073 () Unzipping backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-mu-plugins.zip to C:/Users/Tobyling/Local Sites/doublegracewebcom/app/public/wp-content/upgrade/e13809a6/ using UpdraftPlus_ZipArchive, starting index 0
+0000.101 () Unzip progress: 2 out of 2 files (3.1 KB, mu-plugins/sso.php)
+0000.103 () Moving old data: filesystem method / updraft_dir is potentially possible
+0000.104 () Moving old data: can potentially use wp_filesystem method / -old
+0000.104 () Moving old data out of the way...
+0000.107 () Moving unpacked backup into place...
+0000.114 () Cleaning up rubbish...
+0000.133 () Entity: plugins
+0000.133 () restore_backup(backup_file=backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins.zip, type=plugins, info=a:3:{s:4:"path";s:77:"C:\Users\Tobyling\Local Sites\doublegracewebcom\app\public/wp-content/plugins";s:11:"description";s:7:"Plugins";s:20:"singular_description";s:6:"Plugin";}, last_one=)
+0000.133 () Unpacking backup... (backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins.zip, 927.5 MB)
+0000.136 () Unzipping backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins.zip to C:/Users/Tobyling/Local Sites/doublegracewebcom/app/public/wp-content/upgrade/297c8d55/ using UpdraftPlus_ZipArchive, starting index 0
+0004.226 () Unzip progress: 3933 out of 3976 files (786 B, plugins/akismet/.htaccess)
+0025.901 () Unzip progress: 3976 out of 3976 files (1.4 GB, plugins/all-in-one-wp-migration/doublegraceweb-com-20250925-200022-mog7ykgh1wft.wpress)
+0026.078 () Moving old data: filesystem method / updraft_dir is potentially possible
+0026.080 () Moving old data: can potentially use wp_filesystem method / -old
+0026.080 () Moving old data out of the way...
+0034.095 () Top-level entities being moved: akismet, all-in-one-wp-migration, index.php, polylang-pro, simply-static, simply-static-pro, translatepress-business, translatepress-multilingual, updraftplus, wordpress-seo, wpforms-lite
+0034.155 () Moving unpacked backup into place...
+0038.893 () Top-level entities being moved: akismet, all-in-one-wp-migration, simply-static, simply-static-pro, translatepress-business, translatepress-multilingual, updraftplus, woocommerce, wordpress-seo, wpforms-lite
+0038.939 () Cleaning up rubbish...
+0038.954 () restore_backup(backup_file=backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip, type=plugins, info=a:3:{s:4:"path";s:77:"C:\Users\Tobyling\Local Sites\doublegracewebcom\app\public/wp-content/plugins";s:11:"description";s:7:"Plugins";s:20:"singular_description";s:6:"Plugin";}, last_one=)
+0038.954 () Unpacking backup... (backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip, 58.7 MB)
+0038.959 () Unzipping backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip to C:/Users/Tobyling/Local Sites/doublegracewebcom/app/public/wp-content/upgrade/056970c5/ using UpdraftPlus_ZipArchive, starting index 0
+0049.530 () Unzip progress: 1002 out of 17316 files (10 MB, plugins/simply-static-pro/vendor/aws/aws-sdk-php/src/CostandUsageReportService/CostandUsageReportServiceClient.php)
+0064.546 () Unzip progress: 2003 out of 17316 files (32 MB, plugins/simply-static-pro/vendor/aws/aws-sdk-php/src/data/mediapackage/2017-10-12/api-2.json.php)
+0080.097 () Unzip progress: 2810 out of 17316 files (44.7 MB, plugins/simply-static-pro/vendor/aws/aws-sdk-php/src/Identity/BearerTokenIdentity.php)
+0096.101 () Unzip progress: 3614 out of 17316 files (48.2 MB, plugins/simply-static-pro/vendor/phpseclib/phpseclib/phpseclib/Crypt/EC/Curves/nistp256.php)
+0110.152 () Unzip progress: 4615 out of 17316 files (65.5 MB, plugins/translatepress-multilingual/assets/lib/select2-lib/dist/js/i18n/ro.js)
+0125.078 () Unzip progress: 5616 out of 17316 files (90.2 MB, plugins/updraftplus/vendor/guzzlehttp/psr7/src/MimeType.php)
+0141.186 () Unzip progress: 6419 out of 17316 files (98.7 MB, plugins/woocommerce/assets/client/admin/product-editor/blocks/product-fields/product-details-section-description/editor.asset.php)
+0156.172 () Unzip progress: 7420 out of 17316 files (107.6 MB, plugins/woocommerce/assets/client/blocks/woocommerce/add-to-cart-with-options-grouped-product-selector.js)
+0165.919 () Unzip progress: 8421 out of 17316 files (124.1 MB, plugins/woocommerce/includes/class-wc-payment-tokens.php)
+0181.211 () Unzip progress: 9347 out of 17316 files (130.8 MB, plugins/woocommerce/src/Admin/Features/ProductBlockEditor/Init.php)
+0197.118 () Unzip progress: 9819 out of 17316 files (133 MB, plugins/woocommerce/src/Internal/Admin/Notes/UnsecuredReportFiles.php)
+0213.283 () Unzip progress: 10721 out of 17316 files (138.6 MB, plugins/woocommerce/vendor/composer/autoload_classmap.php)
+0229.087 () Unzip progress: 11507 out of 17316 files (143.1 MB, plugins/wordpress-seo/css/dist/toggle-switch-2630-rtl.css)
+0245.056 () Unzip progress: 12251 out of 17316 files (154.1 MB, plugins/wordpress-seo/src/helpers/indexing-helper.php)
+0258.801 () Unzip progress: 13252 out of 17316 files (164.9 MB, plugins/wpforms-lite/assets/images/richtext/tinymce-toolbar-full.png)
+0272.582 () Unzip progress: 14253 out of 17316 files (178.1 MB, plugins/wpforms-lite/vendor/symfony/polyfill-iconv/Resources/charset/from.cp865.php)
+0288.055 () Unzip progress: 15208 out of 17316 files (182.5 MB, plugins/wpforms-lite/vendor_prefixed/square/square/src/Models/Builders/DisputedPaymentBuilder.php)
+0304.055 () Unzip progress: 16199 out of 17316 files (185.2 MB, plugins/wpforms-lite/vendor_prefixed/square/square/src/Models/GetBankAccountResponse.php)
+0320.180 () Unzip progress: 17166 out of 17316 files (189.1 MB, plugins/wpforms-lite/vendor_prefixed/stripe/stripe-php/lib/Service/Treasury/CreditReversalService.php)
+0322.632 () Unzip progress: 17316 out of 17316 files (189.6 MB, plugins/wpforms-lite/wpforms.php)
+0322.640 () Moving unpacked backup into place...
+0341.190 () Top-level entities being moved: all-in-one-wp-migration, index.php, simply-static, simply-static-pro, translatepress-business, translatepress-multilingual, updraftplus, woocommerce, wordpress-seo, wpforms-lite
+0385.672 () Cleaning up rubbish...
+0385.829 () Entity: themes
+0385.829 () restore_backup(backup_file=backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-themes.zip, type=themes, info=a:3:{s:4:"path";s:76:"C:\Users\Tobyling\Local Sites\doublegracewebcom\app\public/wp-content/themes";s:11:"description";s:6:"Themes";s:20:"singular_description";s:5:"Theme";}, last_one=)
+0385.830 () Unpacking backup... (backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-themes.zip, 24.5 MB)
+0385.834 () Unzipping backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-themes.zip to C:/Users/Tobyling/Local Sites/doublegracewebcom/app/public/wp-content/upgrade/7f155e7a/ using UpdraftPlus_ZipArchive, starting index 0
+0391.903 () Unzip progress: 965 out of 965 files (29.5 MB, themes/yith-wonder/theme.json)
+0391.905 () Moving old data: filesystem method / updraft_dir is potentially possible
+0391.906 () Moving old data: can potentially use wp_filesystem method / -old
+0391.906 () Moving old data out of the way...
+0392.628 () Top-level entities being moved: digitalgrove, grovetech, index.php, twentytwentyfive, twentytwentyfour, twentytwentythree, yith-wonder
+0392.656 () Moving unpacked backup into place...
+0393.362 () Top-level entities being moved: digitalgrove, grovetech, index.php, twentytwentyfive, twentytwentyfour, twentytwentythree, yith-wonder
+0393.415 () Cleaning up rubbish...
+0393.445 () Entity: uploads
+0393.445 () restore_backup(backup_file=backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip, type=uploads, info=a:2:{s:4:"path";s:77:"C:\Users\Tobyling\Local Sites\doublegracewebcom\app\public/wp-content/uploads";s:11:"description";s:7:"Uploads";}, last_one=1)
+0393.446 () Unpacking backup... (backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip, 208.5 MB)
+0393.450 () Unzipping backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip to C:/Users/Tobyling/Local Sites/doublegracewebcom/app/public/wp-content/upgrade/d5405d42/ using UpdraftPlus_ZipArchive, starting index 0
+0398.685 () Unzip progress: 1002 out of 7788 files (15.6 MB, uploads/2025/03/20220113084627_702-2-300x300.jpg)
+0402.545 () Unzip progress: 2003 out of 7788 files (97 MB, uploads/simply-static/temp-files/simply-static-1-1762559956/wp-content/plugins/all-in-one-wp-migration/lib/view/assets/javascript/report.min.js)
+0406.828 () Unzip progress: 3004 out of 7788 files (121.6 MB, uploads/simply-static/temp-files/simply-static-1-1762559956/wp-content/plugins/updraftplus/images/icons/googledrive.png)
+0415.428 () Unzip progress: 4005 out of 7788 files (137 MB, uploads/simply-static/temp-files/simply-static-1-1762559956/wp-content/plugins/woocommerce/assets/images/payment-methods/alipay.svg)
+0423.669 () Unzip progress: 5006 out of 7788 files (155.5 MB, uploads/simply-static/temp-files/simply-static-1-1762559956/wp-content/plugins/wpforms-lite/assets/images/empty-states/no-entries.svg)
+0431.670 () Unzip progress: 6007 out of 7788 files (203.9 MB, uploads/simply-static/temp-files/simply-static-1-1762559956/wp-content/uploads/2025/03/20240228133953_235-1.jpg)
+0438.075 () Unzip progress: 7008 out of 7788 files (256.3 MB, uploads/simply-static/temp-files/simply-static-1-1762559956/wp-includes/blocks/freeform/editor.css)
+0441.510 () Unzip progress: 7788 out of 7788 files (284.3 MB, uploads/wpforms/themes/themes-custom.json)
+0441.516 () Moving old data: filesystem method / updraft_dir is potentially possible
+0441.517 () Moving old data: can potentially use wp_filesystem method / -old
+0441.517 () Moving old data out of the way...
+0442.180 () Moving unpacked backup into place...
+0446.898 () Cleaning up rubbish...
+0447.047 () Restore successful!
+0447.047 () Restore successful

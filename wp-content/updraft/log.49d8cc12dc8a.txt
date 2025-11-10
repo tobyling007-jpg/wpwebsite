@@ -1,0 +1,1145 @@
+0000.001 (0) Opened log file at time: Sat, 08 Nov 2025 19:39:42 +0000 on http://localhost:10004
+0000.009 (0) UpdraftPlus WordPress backup plugin (https://updraftplus.com): 1.25.7 WP: 6.8.3 PHP: 8.2.27 (cgi-fcgi, Windows NT TOBYLING-COMPUT 10.0 build 19045 (Windows 10) AMD64) MySQL: 8.0.35 (max packet size=1073741824) WPLANG: en_US Server: nginx/1.26.1 safe_mode: 0 max_execution_time: 900 memory_limit: 512M (used: 8.6M | 10M) multisite: N openssl: OpenSSL 3.0.15 3 Sep 2024 mcrypt: N LANG:  WP Proxy: disabled ZipArchive::addFile: Y
+0000.017 (0) Free space on disk containing Updraft's temporary directory: 21191.4 MB
+0000.033 (0) Tasks: Backup files: 1 (schedule: unset) Backup DB: 1 (schedule: unset)
+0000.088 (0) Requesting semaphore lock (fd) (apparently not via scheduler)
+0000.125 (0) Set semaphore last lock (fd) time to 2025-11-08 19:39:42
+0000.135 (0) Semaphore lock (fd) complete
+0000.164 (0) Backup run: resumption=0, nonce=49d8cc12dc8a, file_nonce=49d8cc12dc8a begun at=1762630782 (0s ago), job type=backup
+0000.182 (0) Scheduling a resumption (1) after 300 seconds (1762631082) in case this run gets aborted
+0000.255 (0) Checking if we have a zip executable available
+0000.274 (0) Creation of backups of directories: beginning
+0000.305 (0) Beginning creation of dump of plugins (split every: 400 MB)
+0023.742 (0) Total entities for the zip file: 3932 directories, 17360 files (0 skipped as non-modified), 1673.3 MB
+0023.772 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 2.0 seconds have passed since the last write (0 MB, 1 (1) files added so far); re-opening (prior size: 0 KB)
+0024.038 (0) [Warning] A very large file was encountered: plugins/all-in-one-wp-migration/doublegraceweb-com-20250925-200022-mog7ykgh1wft.wpress (size: 1483.3 Mb)
+0024.049 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 25 MB added on this batch (1483.7 MB, 17360 files batched, 43 (44) added so far); re-opening (prior size: 786.4 KB)
+0097.292 (0) A useful amount of data was added after this amount of zip processing: 74 s (normalised: 1.2 s, rate: 20527.6 KB/s)
+0097.312 (0) Performance is good - will increase the amount of data we attempt to batch (time=74.014867067337, normalised_time=1.2471022723919, max_time=97.302407979965, data points known=1, old_max_bytes=26214400, new_max_bytes=209715200)
+0097.331 (0) Zip size is at/near split limit (927.5 MB / 400 MB) - bumping index (from: 0)
+0107.923 (0) Creating zip file manifest (backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins.zip.list-temp.tmp)
+0107.933 (0) Successfully created zip file manifest (size: 2275)
+0107.953 (0) Created plugins zip (0) - 949767.3 KB in 97 s (9789.4 KB/s) (checksums: sha1: 9c0cfe292a9323e15ced2da6408d7d8a580eb26f, sha256: a85bcde25cd14d0e777fd66d8bf64212e159eafd8be083ee24249515b0be6f28)
+0108.003 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0108.013 (0) No remote despatch: user chose no remote backup service
+0108.021 (0) Recording as successfully uploaded: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins.zip
+0108.039 (0) Deleting zip manifest (backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins.zip.list.tmp)
+0108.057 (0) Retain: beginning examination of existing backup sets; user setting: retain_files=2, retain_db=2
+0108.141 (0) Number of backup sets in history: 2; groups (db): 1
+0108.149 (0) Examining (for databases) backup set with group_id=0, nonce=e6f2a30cbfea, datestamp=1755793762 (Aug 21 2025 16:29:22)
+0108.159 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0108.167 (0) Examining (for databases) backup set with group_id=0, nonce=160ab14347db, datestamp=1745949095 (Apr 29 2025 17:51:35)
+0108.167 (0) This backup set (1745949095) was an 'Always Keep' backup, and we have not yet reached any retain limits, so it should be counted in the count of how many have been retained for purposes of the 'how many to retain' count. It will not be pruned. Skipping.
+0108.168 (0) Number of backup sets in history: 2; groups (files): 1
+0108.176 (0) Examining (for files) backup set with nonce=e6f2a30cbfea, datestamp=1755793762 (Aug 21 2025 16:29:22)
+0108.176 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0108.183 (0) Examining (for files) backup set with nonce=160ab14347db, datestamp=1745949095 (Apr 29 2025 17:51:35)
+0108.183 (0) This backup set (1745949095) was an 'Always Keep' backup, and we have not yet reached any retain limits, so it should be counted in the count of how many have been retained for purposes of the 'how many to retain' count. It will not be pruned. Skipping.
+0108.183 (0) This backup set (1745949095) was an 'Always Keep' backup, and we have not yet reached any retain limits, so it should be counted in the count of how many have been retained for purposes of the 'how many to retain' count. It will not be pruned. Skipping.
+0108.183 (0) This backup set (1745949095) was an 'Always Keep' backup, and we have not yet reached any retain limits, so it should be counted in the count of how many have been retained for purposes of the 'how many to retain' count. It will not be pruned. Skipping.
+0108.183 (0) This backup set (1745949095) was an 'Always Keep' backup, and we have not yet reached any retain limits, so it should be counted in the count of how many have been retained for purposes of the 'how many to retain' count. It will not be pruned. Skipping.
+0108.183 (0) This backup set (1745949095) was an 'Always Keep' backup, and we have not yet reached any retain limits, so it should be counted in the count of how many have been retained for purposes of the 'how many to retain' count. It will not be pruned. Skipping.
+0108.183 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0108.183 (0) Retain: saving new backup history (sets now: 2) and finishing retain operation
+0108.215 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 2.0 seconds have passed since the last write (0 MB, 1 (45) files added so far); re-opening (prior size: 0 KB)
+0108.294 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 100 files added (on-disk size: 0.9 KB)
+0108.439 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 200 files added (on-disk size: 0.9 KB)
+0108.556 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 300 files added (on-disk size: 0.9 KB)
+0108.713 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 400 files added (on-disk size: 0.9 KB)
+0108.872 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 500 files added (on-disk size: 0.9 KB)
+0109.015 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 600 files added (on-disk size: 0.9 KB)
+0109.151 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 700 files added (on-disk size: 0.9 KB)
+0109.297 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 800 files added (on-disk size: 0.9 KB)
+0109.459 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 900 files added (on-disk size: 0.9 KB)
+0109.590 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 1000 files added (on-disk size: 0.9 KB)
+0109.652 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (10 MB, 17360 files batched, 1001 (1046) added so far); re-opening (prior size: 0.9 KB)
+0150.759 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 1100 files added (on-disk size: 2872.5 KB)
+0150.908 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 1200 files added (on-disk size: 2872.5 KB)
+0151.035 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 1300 files added (on-disk size: 2872.5 KB)
+0151.150 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 1400 files added (on-disk size: 2872.5 KB)
+0151.263 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 1500 files added (on-disk size: 2872.5 KB)
+0151.374 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 1600 files added (on-disk size: 2872.5 KB)
+0151.485 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 1700 files added (on-disk size: 2872.5 KB)
+0151.596 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 1800 files added (on-disk size: 2872.5 KB)
+0151.720 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 1900 files added (on-disk size: 2872.5 KB)
+0151.848 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 2000 files added (on-disk size: 2872.5 KB)
+0151.937 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (22 MB, 17360 files batched, 1001 (2047) added so far); re-opening (prior size: 2872.5 KB)
+0192.046 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 2100 files added (on-disk size: 5447.5 KB)
+0192.148 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 2200 files added (on-disk size: 5447.5 KB)
+0192.251 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 2300 files added (on-disk size: 5447.5 KB)
+0192.357 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 2400 files added (on-disk size: 5447.5 KB)
+0192.462 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 2500 files added (on-disk size: 5447.5 KB)
+0192.566 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 2600 files added (on-disk size: 5447.5 KB)
+0192.672 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 2700 files added (on-disk size: 5447.5 KB)
+0192.776 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 2800 files added (on-disk size: 5447.5 KB)
+0192.885 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 2900 files added (on-disk size: 5447.5 KB)
+0193.013 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 3000 files added (on-disk size: 5447.5 KB)
+0193.070 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (13.3 MB, 17360 files batched, 1001 (3048) added so far); re-opening (prior size: 5447.5 KB)
+0226.047 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 3100 files added (on-disk size: 7199.2 KB)
+0226.155 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 3200 files added (on-disk size: 7199.2 KB)
+0226.258 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 3300 files added (on-disk size: 7199.2 KB)
+0226.365 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 3400 files added (on-disk size: 7199.2 KB)
+0226.465 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 3500 files added (on-disk size: 7199.2 KB)
+0226.576 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 3600 files added (on-disk size: 7199.2 KB)
+0226.675 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 3700 files added (on-disk size: 7199.2 KB)
+0226.772 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 3800 files added (on-disk size: 7199.2 KB)
+0226.871 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 3900 files added (on-disk size: 7199.2 KB)
+0226.972 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 4000 files added (on-disk size: 7199.2 KB)
+0227.025 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (4.7 MB, 17360 files batched, 1001 (4049) added so far); re-opening (prior size: 7199.2 KB)
+0253.712 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 4100 files added (on-disk size: 8558.6 KB)
+0253.823 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 4200 files added (on-disk size: 8558.6 KB)
+0253.925 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 4300 files added (on-disk size: 8558.6 KB)
+0254.029 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 4400 files added (on-disk size: 8558.6 KB)
+0254.139 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 4500 files added (on-disk size: 8558.6 KB)
+0254.245 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 4600 files added (on-disk size: 8558.6 KB)
+0254.349 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 4700 files added (on-disk size: 8558.6 KB)
+0254.464 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 4800 files added (on-disk size: 8558.6 KB)
+0254.578 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 4900 files added (on-disk size: 8558.6 KB)
+0254.689 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 5000 files added (on-disk size: 8558.6 KB)
+0254.750 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (21.8 MB, 17360 files batched, 1001 (5050) added so far); re-opening (prior size: 8558.6 KB)
+0282.452 (0) The time we have been running (282.4) is approaching the resumption interval (300) - increasing resumption interval to 313
+0282.471 (0) The scheduled resumption is within 45 seconds - will reschedule
+0282.523 (0) Rescheduling resumption 1: moving to 358 seconds from now (1762631423)
+0282.552 (0) To decrease the likelihood of overlaps, increasing resumption interval to: 313 + 45 = 358
+0282.650 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 5100 files added (on-disk size: 18224 KB)
+0282.749 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 5200 files added (on-disk size: 18224 KB)
+0282.848 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 5300 files added (on-disk size: 18224 KB)
+0282.963 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 5400 files added (on-disk size: 18224 KB)
+0283.065 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 5500 files added (on-disk size: 18224 KB)
+0283.165 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 5600 files added (on-disk size: 18224 KB)
+0283.263 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 5700 files added (on-disk size: 18224 KB)
+0283.369 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 5800 files added (on-disk size: 18224 KB)
+0283.471 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 5900 files added (on-disk size: 18224 KB)
+0283.573 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 6000 files added (on-disk size: 18224 KB)
+0283.630 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (21.8 MB, 17360 files batched, 1001 (6051) added so far); re-opening (prior size: 18224 KB)
+0308.533 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 6100 files added (on-disk size: 24341.7 KB)
+0308.631 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 6200 files added (on-disk size: 24341.7 KB)
+0308.783 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 6300 files added (on-disk size: 24341.7 KB)
+0308.885 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 6400 files added (on-disk size: 24341.7 KB)
+0308.986 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 6500 files added (on-disk size: 24341.7 KB)
+0309.088 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 6600 files added (on-disk size: 24341.7 KB)
+0309.199 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 6700 files added (on-disk size: 24341.7 KB)
+0309.304 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 6800 files added (on-disk size: 24341.7 KB)
+0309.408 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 6900 files added (on-disk size: 24341.7 KB)
+0309.516 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 7000 files added (on-disk size: 24341.7 KB)
+0309.573 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (11.4 MB, 17360 files batched, 1001 (7052) added so far); re-opening (prior size: 24341.7 KB)
+0325.590 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 7100 files added (on-disk size: 27622.9 KB)
+0325.692 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 7200 files added (on-disk size: 27622.9 KB)
+0325.794 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 7300 files added (on-disk size: 27622.9 KB)
+0325.895 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 7400 files added (on-disk size: 27622.9 KB)
+0326.006 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 7500 files added (on-disk size: 27622.9 KB)
+0326.109 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 7600 files added (on-disk size: 27622.9 KB)
+0326.208 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 7700 files added (on-disk size: 27622.9 KB)
+0326.309 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 7800 files added (on-disk size: 27622.9 KB)
+0326.409 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 7900 files added (on-disk size: 27622.9 KB)
+0326.509 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 8000 files added (on-disk size: 27622.9 KB)
+0326.565 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (11.7 MB, 17360 files batched, 1001 (8053) added so far); re-opening (prior size: 27622.9 KB)
+0339.138 (0) The time we have been running (339.1) is approaching the resumption interval (358) - increasing resumption interval to 370
+0339.259 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 8100 files added (on-disk size: 35211.6 KB)
+0339.469 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 8200 files added (on-disk size: 35211.6 KB)
+0339.709 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 8300 files added (on-disk size: 35211.6 KB)
+0339.869 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 8400 files added (on-disk size: 35211.6 KB)
+0340.071 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 8500 files added (on-disk size: 35211.6 KB)
+0340.174 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 8600 files added (on-disk size: 35211.6 KB)
+0340.274 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 8700 files added (on-disk size: 35211.6 KB)
+0340.374 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 8800 files added (on-disk size: 35211.6 KB)
+0340.478 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 8900 files added (on-disk size: 35211.6 KB)
+0340.577 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 9000 files added (on-disk size: 35211.6 KB)
+0340.646 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (12.4 MB, 17360 files batched, 1001 (9054) added so far); re-opening (prior size: 35211.6 KB)
+0389.646 (0) The time we have been running (389.6) is approaching the resumption interval (370) - increasing resumption interval to 420
+0389.796 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 9100 files added (on-disk size: 38364.6 KB)
+0389.899 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 9200 files added (on-disk size: 38364.6 KB)
+0390.042 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 9300 files added (on-disk size: 38364.6 KB)
+0390.145 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 9400 files added (on-disk size: 38364.6 KB)
+0390.250 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 9500 files added (on-disk size: 38364.6 KB)
+0390.349 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 9600 files added (on-disk size: 38364.6 KB)
+0390.479 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 9700 files added (on-disk size: 38364.6 KB)
+0390.614 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 9800 files added (on-disk size: 38364.6 KB)
+0390.731 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 9900 files added (on-disk size: 38364.6 KB)
+0390.830 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 10000 files added (on-disk size: 38364.6 KB)
+0390.915 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (5.9 MB, 17360 files batched, 1001 (10055) added so far); re-opening (prior size: 38364.6 KB)
+0426.708 (0) The time we have been running (426.7) is approaching the resumption interval (420) - increasing resumption interval to 457
+0426.863 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 10100 files added (on-disk size: 40126.8 KB)
+0426.970 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 10200 files added (on-disk size: 40126.8 KB)
+0427.088 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 10300 files added (on-disk size: 40126.8 KB)
+0427.188 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 10400 files added (on-disk size: 40126.8 KB)
+0427.291 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 10500 files added (on-disk size: 40126.8 KB)
+0427.395 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 10600 files added (on-disk size: 40126.8 KB)
+0427.497 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 10700 files added (on-disk size: 40126.8 KB)
+0427.616 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 10800 files added (on-disk size: 40126.8 KB)
+0427.719 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 10900 files added (on-disk size: 40126.8 KB)
+0427.817 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 11000 files added (on-disk size: 40126.8 KB)
+0427.877 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (5.1 MB, 17360 files batched, 1001 (11056) added so far); re-opening (prior size: 40126.8 KB)
+0465.036 (0) The time we have been running (465) is approaching the resumption interval (457) - increasing resumption interval to 496
+0465.177 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 11100 files added (on-disk size: 41747.8 KB)
+0465.277 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 11200 files added (on-disk size: 41747.8 KB)
+0465.382 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 11300 files added (on-disk size: 41747.8 KB)
+0465.481 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 11400 files added (on-disk size: 41747.8 KB)
+0465.581 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 11500 files added (on-disk size: 41747.8 KB)
+0465.684 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 11600 files added (on-disk size: 41747.8 KB)
+0465.791 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 11700 files added (on-disk size: 41747.8 KB)
+0465.891 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 11800 files added (on-disk size: 41747.8 KB)
+0466.009 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 11900 files added (on-disk size: 41747.8 KB)
+0466.118 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 12000 files added (on-disk size: 41747.8 KB)
+0466.178 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (13 MB, 17360 files batched, 1001 (12057) added so far); re-opening (prior size: 41747.8 KB)
+0493.187 (0) The time we have been running (493.2) is approaching the resumption interval (496) - increasing resumption interval to 524
+0493.367 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 12100 files added (on-disk size: 46195.5 KB)
+0493.487 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 12200 files added (on-disk size: 46195.5 KB)
+0493.592 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 12300 files added (on-disk size: 46195.5 KB)
+0493.696 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 12400 files added (on-disk size: 46195.5 KB)
+0493.802 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 12500 files added (on-disk size: 46195.5 KB)
+0493.909 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 12600 files added (on-disk size: 46195.5 KB)
+0494.021 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 12700 files added (on-disk size: 46195.5 KB)
+0494.131 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 12800 files added (on-disk size: 46195.5 KB)
+0494.234 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 12900 files added (on-disk size: 46195.5 KB)
+0494.357 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 13000 files added (on-disk size: 46195.5 KB)
+0494.421 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (9.2 MB, 17360 files batched, 1001 (13058) added so far); re-opening (prior size: 46195.5 KB)
+0520.333 (0) The time we have been running (520.2) is approaching the resumption interval (524) - increasing resumption interval to 551
+0520.520 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 13100 files added (on-disk size: 48591.8 KB)
+0521.371 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 13200 files added (on-disk size: 48591.8 KB)
+0521.556 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 13300 files added (on-disk size: 48591.8 KB)
+0521.782 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 13400 files added (on-disk size: 48591.8 KB)
+0521.915 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 13500 files added (on-disk size: 48591.8 KB)
+0522.040 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 13600 files added (on-disk size: 48591.8 KB)
+0522.169 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 13700 files added (on-disk size: 48591.8 KB)
+0522.284 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 13800 files added (on-disk size: 48591.8 KB)
+0522.400 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 13900 files added (on-disk size: 48591.8 KB)
+0522.523 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 14000 files added (on-disk size: 48591.8 KB)
+0522.606 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (14.2 MB, 17360 files batched, 1001 (14059) added so far); re-opening (prior size: 48591.8 KB)
+0553.901 (0) The time we have been running (553.9) is approaching the resumption interval (551) - increasing resumption interval to 584
+0554.065 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 14100 files added (on-disk size: 55832.9 KB)
+0554.168 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 14200 files added (on-disk size: 55832.9 KB)
+0554.275 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 14300 files added (on-disk size: 55832.9 KB)
+0554.383 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 14400 files added (on-disk size: 55832.9 KB)
+0554.491 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 14500 files added (on-disk size: 55832.9 KB)
+0554.599 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 14600 files added (on-disk size: 55832.9 KB)
+0554.707 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 14700 files added (on-disk size: 55832.9 KB)
+0554.832 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 14800 files added (on-disk size: 55832.9 KB)
+0554.950 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 14900 files added (on-disk size: 55832.9 KB)
+0555.059 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 15000 files added (on-disk size: 55832.9 KB)
+0555.122 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (5.9 MB, 17360 files batched, 1001 (15060) added so far); re-opening (prior size: 55832.9 KB)
+0591.028 (0) The time we have been running (591) is approaching the resumption interval (584) - increasing resumption interval to 621
+0591.193 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 15100 files added (on-disk size: 57515.3 KB)
+0591.294 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 15200 files added (on-disk size: 57515.3 KB)
+0591.395 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 15300 files added (on-disk size: 57515.3 KB)
+0591.498 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 15400 files added (on-disk size: 57515.3 KB)
+0591.616 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 15500 files added (on-disk size: 57515.3 KB)
+0591.781 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 15600 files added (on-disk size: 57515.3 KB)
+0591.971 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 15700 files added (on-disk size: 57515.3 KB)
+0592.115 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 15800 files added (on-disk size: 57515.3 KB)
+0592.216 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 15900 files added (on-disk size: 57515.3 KB)
+0592.317 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 16000 files added (on-disk size: 57515.3 KB)
+0592.382 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (2.4 MB, 17360 files batched, 1001 (16061) added so far); re-opening (prior size: 57515.3 KB)
+0625.444 (0) The time we have been running (625.4) is approaching the resumption interval (621) - increasing resumption interval to 656
+0625.458 (0) The scheduled resumption is within 45 seconds - will reschedule
+0625.473 (0) Rescheduling resumption 1: moving to 701 seconds from now (1762632109)
+0625.497 (0) To decrease the likelihood of overlaps, increasing resumption interval to: 656 + 45 = 701
+0625.676 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 16100 files added (on-disk size: 58386.5 KB)
+0625.798 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 16200 files added (on-disk size: 58386.5 KB)
+0625.910 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 16300 files added (on-disk size: 58386.5 KB)
+0626.033 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 16400 files added (on-disk size: 58386.5 KB)
+0626.162 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 16500 files added (on-disk size: 58386.5 KB)
+0626.314 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 16600 files added (on-disk size: 58386.5 KB)
+0626.452 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 16700 files added (on-disk size: 58386.5 KB)
+0626.592 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 16800 files added (on-disk size: 58386.5 KB)
+0626.726 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 16900 files added (on-disk size: 58386.5 KB)
+0626.837 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 17000 files added (on-disk size: 58386.5 KB)
+0626.907 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (4.1 MB, 17360 files batched, 1001 (17062) added so far); re-opening (prior size: 58386.5 KB)
+0659.400 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 17100 files added (on-disk size: 59743 KB)
+0659.544 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 17200 files added (on-disk size: 59743 KB)
+0659.679 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.tmp: 17300 files added (on-disk size: 59743 KB)
+0674.784 (0) The time we have been running (674.8) is approaching the resumption interval (701) - increasing resumption interval to 705
+0675.035 (0) Creating zip file manifest (backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.list-temp.tmp)
+0675.165 (0) Successfully created zip file manifest (size: 1670434)
+0675.966 (0) Created plugins zip (1) - 60078.7 KB in 568 s (105.8 KB/s) (sha1: 68f654a03c08ec8244aea4b1ea0d85cd1ca2e66c, sha256: b1efcedb1da3c5d8ac66873197ae1cd48aeef3e326dfe6d29f5f49899342f3e6)
+0676.028 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0676.035 (0) No remote despatch: user chose no remote backup service
+0676.047 (0) Recording as successfully uploaded: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip
+0676.064 (0) Deleting zip manifest (backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip.list.tmp)
+0676.080 (0) Retain: beginning examination of existing backup sets; user setting: retain_files=2, retain_db=2
+0676.089 (0) Number of backup sets in history: 2; groups (db): 1
+0676.097 (0) Examining (for databases) backup set with group_id=0, nonce=e6f2a30cbfea, datestamp=1755793762 (Aug 21 2025 16:29:22)
+0676.108 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0676.115 (0) Examining (for databases) backup set with group_id=0, nonce=160ab14347db, datestamp=1745949095 (Apr 29 2025 17:51:35)
+0676.115 (0) This backup set (1745949095) was an 'Always Keep' backup, and we have not yet reached any retain limits, so it should be counted in the count of how many have been retained for purposes of the 'how many to retain' count. It will not be pruned. Skipping.
+0676.115 (0) Number of backup sets in history: 2; groups (files): 1
+0676.123 (0) Examining (for files) backup set with nonce=e6f2a30cbfea, datestamp=1755793762 (Aug 21 2025 16:29:22)
+0676.123 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0676.131 (0) Examining (for files) backup set with nonce=160ab14347db, datestamp=1745949095 (Apr 29 2025 17:51:35)
+0676.132 (0) This backup set (1745949095) was an 'Always Keep' backup, and we have not yet reached any retain limits, so it should be counted in the count of how many have been retained for purposes of the 'how many to retain' count. It will not be pruned. Skipping.
+0676.132 (0) This backup set (1745949095) was an 'Always Keep' backup, and we have not yet reached any retain limits, so it should be counted in the count of how many have been retained for purposes of the 'how many to retain' count. It will not be pruned. Skipping.
+0676.132 (0) This backup set (1745949095) was an 'Always Keep' backup, and we have not yet reached any retain limits, so it should be counted in the count of how many have been retained for purposes of the 'how many to retain' count. It will not be pruned. Skipping.
+0676.132 (0) This backup set (1745949095) was an 'Always Keep' backup, and we have not yet reached any retain limits, so it should be counted in the count of how many have been retained for purposes of the 'how many to retain' count. It will not be pruned. Skipping.
+0676.132 (0) This backup set (1745949095) was an 'Always Keep' backup, and we have not yet reached any retain limits, so it should be counted in the count of how many have been retained for purposes of the 'how many to retain' count. It will not be pruned. Skipping.
+0676.132 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0676.132 (0) Retain: saving new backup history (sets now: 2) and finishing retain operation
+0676.174 (0) Beginning creation of dump of themes (split every: 400 MB)
+0677.282 (0) Total entities for the zip file: 110 directories, 855 files (0 skipped as non-modified), 29.5 MB
+0677.592 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-themes.zip.tmp: 100 files added (on-disk size: 0 KB)
+0677.748 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-themes.zip.tmp: 200 files added (on-disk size: 0 KB)
+0677.887 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-themes.zip.tmp: 300 files added (on-disk size: 0 KB)
+0678.035 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-themes.zip.tmp: 400 files added (on-disk size: 0 KB)
+0678.203 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-themes.zip.tmp: 500 files added (on-disk size: 0 KB)
+0678.277 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 2.0 seconds have passed since the last write (20.4 MB, 543 (543) files added so far); re-opening (prior size: 0 KB)
+0702.163 (0) The time we have been running (702.1) is approaching the resumption interval (705) - increasing resumption interval to 733
+0702.254 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-themes.zip.tmp: 600 files added (on-disk size: 16676.7 KB)
+0702.376 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-themes.zip.tmp: 700 files added (on-disk size: 16676.7 KB)
+0702.603 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-themes.zip.tmp: 800 files added (on-disk size: 16676.7 KB)
+0712.594 (0) The time we have been running (712.6) is approaching the resumption interval (733) - increasing resumption interval to 743
+0712.620 (0) Creating zip file manifest (backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-themes.zip.list-temp.tmp)
+0712.632 (0) Successfully created zip file manifest (size: 59120)
+0712.896 (0) Created themes zip (0) - 25133.5 KB in 36.7 s (684.9 KB/s) (sha1: 3c9773503866d3e589bf4b4334f9e9ef07a3d69c, sha256: 35077fda9e8af16a32d714014959b50d14bffbcd6f1b88eb18acf3bbc18c43e6)
+0712.927 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0712.935 (0) No remote despatch: user chose no remote backup service
+0712.943 (0) Recording as successfully uploaded: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-themes.zip
+0712.959 (0) Deleting zip manifest (backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-themes.zip.list.tmp)
+0712.977 (0) Retain: beginning examination of existing backup sets; user setting: retain_files=2, retain_db=2
+0712.986 (0) Number of backup sets in history: 2; groups (db): 1
+0712.993 (0) Examining (for databases) backup set with group_id=0, nonce=e6f2a30cbfea, datestamp=1755793762 (Aug 21 2025 16:29:22)
+0713.002 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0713.010 (0) Examining (for databases) backup set with group_id=0, nonce=160ab14347db, datestamp=1745949095 (Apr 29 2025 17:51:35)
+0713.010 (0) This backup set (1745949095) was an 'Always Keep' backup, and we have not yet reached any retain limits, so it should be counted in the count of how many have been retained for purposes of the 'how many to retain' count. It will not be pruned. Skipping.
+0713.010 (0) Number of backup sets in history: 2; groups (files): 1
+0713.018 (0) Examining (for files) backup set with nonce=e6f2a30cbfea, datestamp=1755793762 (Aug 21 2025 16:29:22)
+0713.018 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0713.026 (0) Examining (for files) backup set with nonce=160ab14347db, datestamp=1745949095 (Apr 29 2025 17:51:35)
+0713.026 (0) This backup set (1745949095) was an 'Always Keep' backup, and we have not yet reached any retain limits, so it should be counted in the count of how many have been retained for purposes of the 'how many to retain' count. It will not be pruned. Skipping.
+0713.026 (0) This backup set (1745949095) was an 'Always Keep' backup, and we have not yet reached any retain limits, so it should be counted in the count of how many have been retained for purposes of the 'how many to retain' count. It will not be pruned. Skipping.
+0713.026 (0) This backup set (1745949095) was an 'Always Keep' backup, and we have not yet reached any retain limits, so it should be counted in the count of how many have been retained for purposes of the 'how many to retain' count. It will not be pruned. Skipping.
+0713.026 (0) This backup set (1745949095) was an 'Always Keep' backup, and we have not yet reached any retain limits, so it should be counted in the count of how many have been retained for purposes of the 'how many to retain' count. It will not be pruned. Skipping.
+0713.026 (0) This backup set (1745949095) was an 'Always Keep' backup, and we have not yet reached any retain limits, so it should be counted in the count of how many have been retained for purposes of the 'how many to retain' count. It will not be pruned. Skipping.
+0713.026 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0713.026 (0) Retain: saving new backup history (sets now: 2) and finishing retain operation
+0713.062 (0) Exclusion option setting (uploads): backup*,*backups,backwpup*,wp-clone,snapshots,wp-staging
+0713.070 (0) Looking for candidates to backup in: C:\Users\Tobyling\Local Sites\doublegracewebcom\app\public/wp-content/uploads
+0713.079 (0) finding files: 2025: adding to list (1)
+0713.093 (0) finding files: rank-math: adding to list (2)
+0713.104 (0) finding files: simply-static: adding to list (3)
+0713.112 (0) finding files: wc-logs: adding to list (4)
+0713.120 (0) finding files: woocommerce-placeholder-1024x1024.png: adding to list (5)
+0713.127 (0) finding files: woocommerce-placeholder-150x150.png: adding to list (6)
+0713.136 (0) finding files: woocommerce-placeholder-300x300.png: adding to list (7)
+0713.144 (0) finding files: woocommerce-placeholder-768x768.png: adding to list (8)
+0713.151 (0) finding files: woocommerce-placeholder.png: adding to list (9)
+0713.159 (0) finding files: woocommerce_uploads: adding to list (10)
+0713.167 (0) finding files: wpforms: adding to list (11)
+0713.176 (0) Beginning creation of dump of uploads (split every: 400 MB)
+0719.619 (0) Total entities for the zip file: 785 directories, 7079 files (0 skipped as non-modified), 285.2 MB
+0719.634 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 2.0 seconds have passed since the last write (0 MB, 1 (1) files added so far); re-opening (prior size: 0 KB)
+0719.718 (0) The time we have been running (719.7) is approaching the resumption interval (743) - increasing resumption interval to 750
+0719.859 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 100 files added (on-disk size: 261.1 KB)
+0719.970 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 200 files added (on-disk size: 261.1 KB)
+0720.089 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 300 files added (on-disk size: 261.1 KB)
+0720.207 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 400 files added (on-disk size: 261.1 KB)
+0720.312 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 500 files added (on-disk size: 261.1 KB)
+0720.326 (0) Zip: setCompressionName failed on: uploads/2025/03/eyJidWNrZXQiOiJjbXMtaW1nbGliLXByZCIsImtleSI6IlJNSVAvMjAyMDA1MTUvcmhtcDF6NDJzYS1NVFV6T1RNd09URTRNRFkzTlY5Q1FWUmxZMmh1YjJ4dloza3RNVjgwT0RZMU5qUT0uanBlZyIsInJlZ2lvbiI6ImFwLXNvdXRoZWFzdC0xIiwiZm9ybWF0IjoianBlZyIsInF1Y.jpg
+0720.421 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 600 files added (on-disk size: 261.1 KB)
+0720.537 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 700 files added (on-disk size: 261.1 KB)
+0720.639 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 800 files added (on-disk size: 261.1 KB)
+0720.746 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 900 files added (on-disk size: 261.1 KB)
+0720.863 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 1000 files added (on-disk size: 261.1 KB)
+0720.873 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (70.3 MB, 7079 files batched, 1001 (1002) added so far); re-opening (prior size: 261.1 KB)
+0722.427 (0) The time we have been running (722.3) is approaching the resumption interval (750) - increasing resumption interval to 753
+0722.548 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 1100 files added (on-disk size: 72145.1 KB)
+0722.653 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 1200 files added (on-disk size: 72145.1 KB)
+0722.786 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 1300 files added (on-disk size: 72145.1 KB)
+0723.714 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 1400 files added (on-disk size: 72145.1 KB)
+0723.824 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 1500 files added (on-disk size: 72145.1 KB)
+0723.958 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 1600 files added (on-disk size: 72145.1 KB)
+0724.074 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 1700 files added (on-disk size: 72145.1 KB)
+0724.197 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 1800 files added (on-disk size: 72145.1 KB)
+0724.319 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 1900 files added (on-disk size: 72145.1 KB)
+0724.439 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 2000 files added (on-disk size: 72145.1 KB)
+0724.453 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (47.9 MB, 7079 files batched, 1001 (2003) added so far); re-opening (prior size: 72145.1 KB)
+0741.137 (0) The time we have been running (741.1) is approaching the resumption interval (753) - increasing resumption interval to 772
+0741.276 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 2100 files added (on-disk size: 94950.1 KB)
+0741.381 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 2200 files added (on-disk size: 94950.1 KB)
+0741.483 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 2300 files added (on-disk size: 94950.1 KB)
+0741.609 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 2400 files added (on-disk size: 94950.1 KB)
+0741.730 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 2500 files added (on-disk size: 94950.1 KB)
+0741.861 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 2600 files added (on-disk size: 94950.1 KB)
+0742.008 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 2700 files added (on-disk size: 94950.1 KB)
+0742.126 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 2800 files added (on-disk size: 94950.1 KB)
+0742.229 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 2900 files added (on-disk size: 94950.1 KB)
+0742.330 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 3000 files added (on-disk size: 94950.1 KB)
+0742.342 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (13 MB, 7079 files batched, 1001 (3004) added so far); re-opening (prior size: 94950.1 KB)
+0759.422 (0) The time we have been running (759.4) is approaching the resumption interval (772) - increasing resumption interval to 790
+0759.565 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 3100 files added (on-disk size: 99907.7 KB)
+0759.671 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 3200 files added (on-disk size: 99907.7 KB)
+0759.707 (0) Zip: setCompressionName failed on: uploads/simply-static/temp-files/simply-static-1-1762559956/wp-content/plugins/woocommerce/assets/images/pattern-placeholders/white-black-black-and-white-photograph-monochrome-photography.jpg
+0759.792 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 3300 files added (on-disk size: 99907.7 KB)
+0759.911 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 3400 files added (on-disk size: 99907.7 KB)
+0760.050 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 3500 files added (on-disk size: 99907.7 KB)
+0760.181 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 3600 files added (on-disk size: 99907.7 KB)
+0760.296 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 3700 files added (on-disk size: 99907.7 KB)
+0760.413 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 3800 files added (on-disk size: 99907.7 KB)
+0760.526 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 3900 files added (on-disk size: 99907.7 KB)
+0760.640 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 4000 files added (on-disk size: 99907.7 KB)
+0760.654 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (19.9 MB, 7079 files batched, 1001 (4005) added so far); re-opening (prior size: 99907.7 KB)
+0779.008 (0) The time we have been running (779) is approaching the resumption interval (790) - increasing resumption interval to 809
+0779.162 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 4100 files added (on-disk size: 110270.2 KB)
+0779.265 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 4200 files added (on-disk size: 110270.2 KB)
+0779.372 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 4300 files added (on-disk size: 110270.2 KB)
+0779.482 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 4400 files added (on-disk size: 110270.2 KB)
+0779.587 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 4500 files added (on-disk size: 110270.2 KB)
+0779.694 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 4600 files added (on-disk size: 110270.2 KB)
+0779.718 (0) Zip: setCompressionName failed on: uploads/simply-static/temp-files/simply-static-1-1762559956/wp-content/plugins/yith-paypal-payments-for-woocommerce-extended/plugin-fw/assets/css/jquery-ui/images/ui-bg_flat_0_aaaaaa_40x100.png
+0779.747 (0) Zip: setCompressionName failed on: uploads/simply-static/temp-files/simply-static-1-1762559956/wp-content/plugins/yith-paypal-payments-for-woocommerce-extended/plugin-fw/assets/css/jquery-ui/images/ui-bg_flat_75_ffffff_40x100.png
+0779.761 (0) Zip: setCompressionName failed on: uploads/simply-static/temp-files/simply-static-1-1762559956/wp-content/plugins/yith-paypal-payments-for-woocommerce-extended/plugin-fw/assets/css/jquery-ui/images/ui-bg_glass_55_fbf9ee_1x400.png
+0779.776 (0) Zip: setCompressionName failed on: uploads/simply-static/temp-files/simply-static-1-1762559956/wp-content/plugins/yith-paypal-payments-for-woocommerce-extended/plugin-fw/assets/css/jquery-ui/images/ui-bg_glass_65_ffffff_1x400.png
+0779.797 (0) Zip: setCompressionName failed on: uploads/simply-static/temp-files/simply-static-1-1762559956/wp-content/plugins/yith-paypal-payments-for-woocommerce-extended/plugin-fw/assets/css/jquery-ui/images/ui-bg_glass_75_dadada_1x400.png
+0779.810 (0) Zip: setCompressionName failed on: uploads/simply-static/temp-files/simply-static-1-1762559956/wp-content/plugins/yith-paypal-payments-for-woocommerce-extended/plugin-fw/assets/css/jquery-ui/images/ui-bg_glass_75_e6e6e6_1x400.png
+0779.825 (0) Zip: setCompressionName failed on: uploads/simply-static/temp-files/simply-static-1-1762559956/wp-content/plugins/yith-paypal-payments-for-woocommerce-extended/plugin-fw/assets/css/jquery-ui/images/ui-bg_glass_95_fef1ec_1x400.png
+0779.838 (0) Zip: setCompressionName failed on: uploads/simply-static/temp-files/simply-static-1-1762559956/wp-content/plugins/yith-paypal-payments-for-woocommerce-extended/plugin-fw/assets/css/jquery-ui/images/ui-bg_highlight-soft_75_cccccc_1x100.png
+0779.852 (0) Zip: setCompressionName failed on: uploads/simply-static/temp-files/simply-static-1-1762559956/wp-content/plugins/yith-paypal-payments-for-woocommerce-extended/plugin-fw/assets/css/jquery-ui/images/ui-icons_222222_256x240.png
+0779.875 (0) Zip: setCompressionName failed on: uploads/simply-static/temp-files/simply-static-1-1762559956/wp-content/plugins/yith-paypal-payments-for-woocommerce-extended/plugin-fw/assets/css/jquery-ui/images/ui-icons_2e83ff_256x240.png
+0779.884 (0) Zip: setCompressionName failed on: uploads/simply-static/temp-files/simply-static-1-1762559956/wp-content/plugins/yith-paypal-payments-for-woocommerce-extended/plugin-fw/assets/css/jquery-ui/images/ui-icons_454545_256x240.png
+0779.894 (0) Zip: setCompressionName failed on: uploads/simply-static/temp-files/simply-static-1-1762559956/wp-content/plugins/yith-paypal-payments-for-woocommerce-extended/plugin-fw/assets/css/jquery-ui/images/ui-icons_888888_256x240.png
+0779.903 (0) Zip: setCompressionName failed on: uploads/simply-static/temp-files/simply-static-1-1762559956/wp-content/plugins/yith-paypal-payments-for-woocommerce-extended/plugin-fw/assets/css/jquery-ui/images/ui-icons_cd0a0a_256x240.png
+0779.987 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 4700 files added (on-disk size: 110270.2 KB)
+0780.072 (0) Zip: setCompressionName failed on: uploads/simply-static/temp-files/simply-static-1-1762559956/wp-content/plugins/yith-stripe-payments-for-woocommerce-extended/plugin-fw/assets/css/jquery-ui/images/ui-bg_flat_0_aaaaaa_40x100.png
+0780.081 (0) Zip: setCompressionName failed on: uploads/simply-static/temp-files/simply-static-1-1762559956/wp-content/plugins/yith-stripe-payments-for-woocommerce-extended/plugin-fw/assets/css/jquery-ui/images/ui-bg_flat_75_ffffff_40x100.png
+0780.089 (0) Zip: setCompressionName failed on: uploads/simply-static/temp-files/simply-static-1-1762559956/wp-content/plugins/yith-stripe-payments-for-woocommerce-extended/plugin-fw/assets/css/jquery-ui/images/ui-bg_glass_55_fbf9ee_1x400.png
+0780.101 (0) Zip: setCompressionName failed on: uploads/simply-static/temp-files/simply-static-1-1762559956/wp-content/plugins/yith-stripe-payments-for-woocommerce-extended/plugin-fw/assets/css/jquery-ui/images/ui-bg_glass_65_ffffff_1x400.png
+0780.111 (0) Zip: setCompressionName failed on: uploads/simply-static/temp-files/simply-static-1-1762559956/wp-content/plugins/yith-stripe-payments-for-woocommerce-extended/plugin-fw/assets/css/jquery-ui/images/ui-bg_glass_75_dadada_1x400.png
+0780.120 (0) Zip: setCompressionName failed on: uploads/simply-static/temp-files/simply-static-1-1762559956/wp-content/plugins/yith-stripe-payments-for-woocommerce-extended/plugin-fw/assets/css/jquery-ui/images/ui-bg_glass_75_e6e6e6_1x400.png
+0780.129 (0) Zip: setCompressionName failed on: uploads/simply-static/temp-files/simply-static-1-1762559956/wp-content/plugins/yith-stripe-payments-for-woocommerce-extended/plugin-fw/assets/css/jquery-ui/images/ui-bg_glass_95_fef1ec_1x400.png
+0780.138 (0) Zip: setCompressionName failed on: uploads/simply-static/temp-files/simply-static-1-1762559956/wp-content/plugins/yith-stripe-payments-for-woocommerce-extended/plugin-fw/assets/css/jquery-ui/images/ui-bg_highlight-soft_75_cccccc_1x100.png
+0780.147 (0) Zip: setCompressionName failed on: uploads/simply-static/temp-files/simply-static-1-1762559956/wp-content/plugins/yith-stripe-payments-for-woocommerce-extended/plugin-fw/assets/css/jquery-ui/images/ui-icons_222222_256x240.png
+0780.156 (0) Zip: setCompressionName failed on: uploads/simply-static/temp-files/simply-static-1-1762559956/wp-content/plugins/yith-stripe-payments-for-woocommerce-extended/plugin-fw/assets/css/jquery-ui/images/ui-icons_2e83ff_256x240.png
+0780.165 (0) Zip: setCompressionName failed on: uploads/simply-static/temp-files/simply-static-1-1762559956/wp-content/plugins/yith-stripe-payments-for-woocommerce-extended/plugin-fw/assets/css/jquery-ui/images/ui-icons_454545_256x240.png
+0780.176 (0) Zip: setCompressionName failed on: uploads/simply-static/temp-files/simply-static-1-1762559956/wp-content/plugins/yith-stripe-payments-for-woocommerce-extended/plugin-fw/assets/css/jquery-ui/images/ui-icons_888888_256x240.png
+0780.188 (0) Zip: setCompressionName failed on: uploads/simply-static/temp-files/simply-static-1-1762559956/wp-content/plugins/yith-stripe-payments-for-woocommerce-extended/plugin-fw/assets/css/jquery-ui/images/ui-icons_cd0a0a_256x240.png
+0780.229 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 4800 files added (on-disk size: 110270.2 KB)
+0780.349 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 4900 files added (on-disk size: 110270.2 KB)
+0780.454 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 5000 files added (on-disk size: 110270.2 KB)
+0780.468 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (30 MB, 7079 files batched, 1001 (5006) added so far); re-opening (prior size: 110270.2 KB)
+0794.700 (0) The time we have been running (794.6) is approaching the resumption interval (809) - increasing resumption interval to 825
+0794.855 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 5100 files added (on-disk size: 129206.5 KB)
+0794.955 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 5200 files added (on-disk size: 129206.5 KB)
+0795.056 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 5300 files added (on-disk size: 129206.5 KB)
+0795.157 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 5400 files added (on-disk size: 129206.5 KB)
+0795.257 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 5500 files added (on-disk size: 129206.5 KB)
+0795.352 (0) Zip: setCompressionName failed on: uploads/simply-static/temp-files/simply-static-1-1762559956/wp-content/uploads/2025/03/tcn-d900-7c49sp-tcn-touch-screen-e-cigarette-cbd-vape-vending-machine-with-age-verification-100x100.jpg
+0795.361 (0) Zip: setCompressionName failed on: uploads/simply-static/temp-files/simply-static-1-1762559956/wp-content/uploads/2025/03/tcn-d900-7c49sp-tcn-touch-screen-e-cigarette-cbd-vape-vending-machine-with-age-verification-150x150.jpg
+0795.370 (0) Zip: setCompressionName failed on: uploads/simply-static/temp-files/simply-static-1-1762559956/wp-content/uploads/2025/03/tcn-d900-7c49sp-tcn-touch-screen-e-cigarette-cbd-vape-vending-machine-with-age-verification-300x300.jpg
+0795.382 (0) Zip: setCompressionName failed on: uploads/simply-static/temp-files/simply-static-1-1762559956/wp-content/uploads/2025/03/tcn-d900-7c49sp-tcn-touch-screen-e-cigarette-cbd-vape-vending-machine-with-age-verification-600x600.jpg
+0795.392 (0) Zip: setCompressionName failed on: uploads/simply-static/temp-files/simply-static-1-1762559956/wp-content/uploads/2025/03/tcn-d900-7c49sp-tcn-touch-screen-e-cigarette-cbd-vape-vending-machine-with-age-verification-768x768.jpg
+0795.401 (0) Zip: setCompressionName failed on: uploads/simply-static/temp-files/simply-static-1-1762559956/wp-content/uploads/2025/03/tcn-d900-7c49sp-tcn-touch-screen-e-cigarette-cbd-vape-vending-machine-with-age-verification-副本-100x100.jpg
+0795.411 (0) Zip: setCompressionName failed on: uploads/simply-static/temp-files/simply-static-1-1762559956/wp-content/uploads/2025/03/tcn-d900-7c49sp-tcn-touch-screen-e-cigarette-cbd-vape-vending-machine-with-age-verification-副本-150x150.jpg
+0795.420 (0) Zip: setCompressionName failed on: uploads/simply-static/temp-files/simply-static-1-1762559956/wp-content/uploads/2025/03/tcn-d900-7c49sp-tcn-touch-screen-e-cigarette-cbd-vape-vending-machine-with-age-verification-副本-271x300.jpg
+0795.431 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 5600 files added (on-disk size: 129206.5 KB)
+0795.440 (0) Zip: setCompressionName failed on: uploads/simply-static/temp-files/simply-static-1-1762559956/wp-content/uploads/2025/03/tcn-d900-7c49sp-tcn-touch-screen-e-cigarette-cbd-vape-vending-machine-with-age-verification-副本-300x300.jpg
+0795.450 (0) Zip: setCompressionName failed on: uploads/simply-static/temp-files/simply-static-1-1762559956/wp-content/uploads/2025/03/tcn-d900-7c49sp-tcn-touch-screen-e-cigarette-cbd-vape-vending-machine-with-age-verification-副本-600x663.jpg
+0795.460 (0) Zip: setCompressionName failed on: uploads/simply-static/temp-files/simply-static-1-1762559956/wp-content/uploads/2025/03/tcn-d900-7c49sp-tcn-touch-screen-e-cigarette-cbd-vape-vending-machine-with-age-verification-副本-768x849.jpg
+0795.469 (0) Zip: setCompressionName failed on: uploads/simply-static/temp-files/simply-static-1-1762559956/wp-content/uploads/2025/03/tcn-d900-7c49sp-tcn-touch-screen-e-cigarette-cbd-vape-vending-machine-with-age-verification-副本-926x1024.jpg
+0795.565 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 5700 files added (on-disk size: 129206.5 KB)
+0795.665 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 5800 files added (on-disk size: 129206.5 KB)
+0795.783 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 5900 files added (on-disk size: 129206.5 KB)
+0795.891 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 6000 files added (on-disk size: 129206.5 KB)
+0795.907 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (68.1 MB, 7079 files batched, 1001 (6007) added so far); re-opening (prior size: 129206.5 KB)
+0808.142 (0) The time we have been running (808.1) is approaching the resumption interval (825) - increasing resumption interval to 839
+0808.340 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 6100 files added (on-disk size: 198920 KB)
+0808.497 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 6200 files added (on-disk size: 198920 KB)
+0808.619 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 6300 files added (on-disk size: 198920 KB)
+0808.741 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 6400 files added (on-disk size: 198920 KB)
+0808.855 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 6500 files added (on-disk size: 198920 KB)
+0809.030 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 6600 files added (on-disk size: 198920 KB)
+0809.173 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 6700 files added (on-disk size: 198920 KB)
+0809.284 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 6800 files added (on-disk size: 198920 KB)
+0809.388 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 6900 files added (on-disk size: 198920 KB)
+0809.512 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.tmp: 7000 files added (on-disk size: 198920 KB)
+0809.528 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (33.5 MB, 7079 files batched, 1001 (7008) added so far); re-opening (prior size: 198920 KB)
+0829.493 (0) The time we have been running (829.5) is approaching the resumption interval (839) - increasing resumption interval to 860
+0832.811 (0) The time we have been running (832.8) is approaching the resumption interval (860) - increasing resumption interval to 863
+0832.917 (0) Creating zip file manifest (backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.list-temp.tmp)
+0832.960 (0) Successfully created zip file manifest (size: 929200)
+0835.398 (0) Created uploads zip (0) - 213540.3 KB in 122.2 s (1747.5 KB/s) (sha1: 250c9ced6e0946f41bfdfbcaec0da0a374389ebb, sha256: 0b6f221586b9f52115aa047487251f487e7e507087d2672b5d6a3c02ddf506cd)
+0835.433 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0835.441 (0) No remote despatch: user chose no remote backup service
+0835.448 (0) Recording as successfully uploaded: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip
+0835.464 (0) Deleting zip manifest (backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip.list.tmp)
+0835.482 (0) Retain: beginning examination of existing backup sets; user setting: retain_files=2, retain_db=2
+0835.490 (0) Number of backup sets in history: 2; groups (db): 1
+0835.497 (0) Examining (for databases) backup set with group_id=0, nonce=e6f2a30cbfea, datestamp=1755793762 (Aug 21 2025 16:29:22)
+0835.507 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0835.516 (0) Examining (for databases) backup set with group_id=0, nonce=160ab14347db, datestamp=1745949095 (Apr 29 2025 17:51:35)
+0835.516 (0) This backup set (1745949095) was an 'Always Keep' backup, and we have not yet reached any retain limits, so it should be counted in the count of how many have been retained for purposes of the 'how many to retain' count. It will not be pruned. Skipping.
+0835.516 (0) Number of backup sets in history: 2; groups (files): 1
+0835.527 (0) Examining (for files) backup set with nonce=e6f2a30cbfea, datestamp=1755793762 (Aug 21 2025 16:29:22)
+0835.527 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0835.538 (0) Examining (for files) backup set with nonce=160ab14347db, datestamp=1745949095 (Apr 29 2025 17:51:35)
+0835.538 (0) This backup set (1745949095) was an 'Always Keep' backup, and we have not yet reached any retain limits, so it should be counted in the count of how many have been retained for purposes of the 'how many to retain' count. It will not be pruned. Skipping.
+0835.538 (0) This backup set (1745949095) was an 'Always Keep' backup, and we have not yet reached any retain limits, so it should be counted in the count of how many have been retained for purposes of the 'how many to retain' count. It will not be pruned. Skipping.
+0835.538 (0) This backup set (1745949095) was an 'Always Keep' backup, and we have not yet reached any retain limits, so it should be counted in the count of how many have been retained for purposes of the 'how many to retain' count. It will not be pruned. Skipping.
+0835.538 (0) This backup set (1745949095) was an 'Always Keep' backup, and we have not yet reached any retain limits, so it should be counted in the count of how many have been retained for purposes of the 'how many to retain' count. It will not be pruned. Skipping.
+0835.538 (0) This backup set (1745949095) was an 'Always Keep' backup, and we have not yet reached any retain limits, so it should be counted in the count of how many have been retained for purposes of the 'how many to retain' count. It will not be pruned. Skipping.
+0835.538 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0835.538 (0) Retain: saving new backup history (sets now: 2) and finishing retain operation
+0835.581 (0) Beginning creation of dump of mu-plugins (split every: 400 MB)
+0835.607 (0) Total entities for the zip file: 1 directories, 1 files (0 skipped as non-modified), 0 MB
+0835.645 (0) The time we have been running (835.6) is approaching the resumption interval (863) - increasing resumption interval to 866
+0835.662 (0) Creating zip file manifest (backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-mu-plugins.zip.list-temp.tmp)
+0835.672 (0) Successfully created zip file manifest (size: 55)
+0835.714 (0) Created mu-plugins zip (0) - 1.2 KB in 0.1 s (10.7 KB/s) (sha1: 921774db1f6551d37c4a9a0af45be945e9f815b7, sha256: 517d4ca12beb60f9cb8bea75cad9f29eceecdf6dccc2a27a002db50ab0c4bbbd)
+0835.743 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0835.751 (0) No remote despatch: user chose no remote backup service
+0835.761 (0) Recording as successfully uploaded: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-mu-plugins.zip
+0835.777 (0) Deleting zip manifest (backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-mu-plugins.zip.list.tmp)
+0835.796 (0) Retain: beginning examination of existing backup sets; user setting: retain_files=2, retain_db=2
+0835.806 (0) Number of backup sets in history: 2; groups (db): 1
+0835.815 (0) Examining (for databases) backup set with group_id=0, nonce=e6f2a30cbfea, datestamp=1755793762 (Aug 21 2025 16:29:22)
+0835.815 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0835.863 (0) Examining (for databases) backup set with group_id=0, nonce=160ab14347db, datestamp=1745949095 (Apr 29 2025 17:51:35)
+0835.863 (0) This backup set (1745949095) was an 'Always Keep' backup, and we have not yet reached any retain limits, so it should be counted in the count of how many have been retained for purposes of the 'how many to retain' count. It will not be pruned. Skipping.
+0835.863 (0) Number of backup sets in history: 2; groups (files): 1
+0835.871 (0) Examining (for files) backup set with nonce=e6f2a30cbfea, datestamp=1755793762 (Aug 21 2025 16:29:22)
+0835.871 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0835.879 (0) Examining (for files) backup set with nonce=160ab14347db, datestamp=1745949095 (Apr 29 2025 17:51:35)
+0835.879 (0) This backup set (1745949095) was an 'Always Keep' backup, and we have not yet reached any retain limits, so it should be counted in the count of how many have been retained for purposes of the 'how many to retain' count. It will not be pruned. Skipping.
+0835.879 (0) This backup set (1745949095) was an 'Always Keep' backup, and we have not yet reached any retain limits, so it should be counted in the count of how many have been retained for purposes of the 'how many to retain' count. It will not be pruned. Skipping.
+0835.879 (0) This backup set (1745949095) was an 'Always Keep' backup, and we have not yet reached any retain limits, so it should be counted in the count of how many have been retained for purposes of the 'how many to retain' count. It will not be pruned. Skipping.
+0835.879 (0) This backup set (1745949095) was an 'Always Keep' backup, and we have not yet reached any retain limits, so it should be counted in the count of how many have been retained for purposes of the 'how many to retain' count. It will not be pruned. Skipping.
+0835.879 (0) This backup set (1745949095) was an 'Always Keep' backup, and we have not yet reached any retain limits, so it should be counted in the count of how many have been retained for purposes of the 'how many to retain' count. It will not be pruned. Skipping.
+0835.879 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0835.880 (0) Retain: saving new backup history (sets now: 2) and finishing retain operation
+0835.922 (0) Beginning backup of other directories found in the content directory (index: 0)
+0835.935 (0) Exclusion option setting (others): upgrade,cache,updraft,backup*,*backups,mysql.sql,debug.log
+0835.952 (0) Looking for candidates to backup in: C:\Users\Tobyling\Local Sites\doublegracewebcom\app\public/wp-content
+0835.959 (0) finding files: ai1wm-backups: skipping: excluded by options (glob)
+0835.968 (0) finding files: index.php: adding to list (1)
+0835.980 (0) finding files: jetpack-waf: adding to list (2)
+0835.987 (0) finding files: languages: adding to list (3)
+0835.997 (0) finding files: mu-plugins: skipping: this is the mu-plugins directory
+0836.006 (0) finding files: plugins: skipping: this is the plugins directory
+0836.015 (0) finding files: themes: skipping: this is the themes directory
+0836.022 (0) finding files: updraft: skipping: this is the updraft directory
+0836.029 (0) finding files: upgrade: skipping: excluded by options
+0836.036 (0) finding files: upgrade-temp-backup: adding to list (4)
+0836.043 (0) finding files: uploads: skipping: this is the uploads directory
+0836.049 (0) finding files: wpbot-dfv2-client: adding to list (5)
+0846.313 (0) Total entities for the zip file: 478 directories, 10661 files (0 skipped as non-modified), 42.2 MB
+0846.327 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 2.0 seconds have passed since the last write (0 MB, 1 (1) files added so far); re-opening (prior size: 0 KB)
+0846.378 (0) The time we have been running (846.4) is approaching the resumption interval (866) - increasing resumption interval to 877
+0846.491 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 100 files added (on-disk size: 104.9 KB)
+0846.594 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 200 files added (on-disk size: 104.9 KB)
+0846.695 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 300 files added (on-disk size: 104.9 KB)
+0846.793 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 400 files added (on-disk size: 104.9 KB)
+0846.893 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 500 files added (on-disk size: 104.9 KB)
+0846.993 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 600 files added (on-disk size: 104.9 KB)
+0847.092 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 700 files added (on-disk size: 104.9 KB)
+0847.193 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 800 files added (on-disk size: 104.9 KB)
+0847.304 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 900 files added (on-disk size: 104.9 KB)
+0847.418 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 1000 files added (on-disk size: 104.9 KB)
+0847.429 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (18.8 MB, 10661 files batched, 1001 (1002) added so far); re-opening (prior size: 104.9 KB)
+0871.795 (0) The time we have been running (871.8) is approaching the resumption interval (877) - increasing resumption interval to 902
+0871.916 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 1100 files added (on-disk size: 5120.9 KB)
+0872.016 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 1200 files added (on-disk size: 5120.9 KB)
+0872.119 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 1300 files added (on-disk size: 5120.9 KB)
+0872.219 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 1400 files added (on-disk size: 5120.9 KB)
+0872.319 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 1500 files added (on-disk size: 5120.9 KB)
+0872.423 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 1600 files added (on-disk size: 5120.9 KB)
+0872.522 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 1700 files added (on-disk size: 5120.9 KB)
+0872.622 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 1800 files added (on-disk size: 5120.9 KB)
+0872.726 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 1900 files added (on-disk size: 5120.9 KB)
+0872.832 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 2000 files added (on-disk size: 5120.9 KB)
+0872.845 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (2.4 MB, 10661 files batched, 1001 (2003) added so far); re-opening (prior size: 5120.9 KB)
+0906.075 (0) The time we have been running (906) is approaching the resumption interval (902) - increasing resumption interval to 937
+0906.208 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 2100 files added (on-disk size: 6108.4 KB)
+0906.342 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 2200 files added (on-disk size: 6108.4 KB)
+0906.470 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 2300 files added (on-disk size: 6108.4 KB)
+0906.656 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 2400 files added (on-disk size: 6108.4 KB)
+0906.783 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 2500 files added (on-disk size: 6108.4 KB)
+0906.898 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 2600 files added (on-disk size: 6108.4 KB)
+0907.007 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 2700 files added (on-disk size: 6108.4 KB)
+0907.112 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 2800 files added (on-disk size: 6108.4 KB)
+0907.216 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 2900 files added (on-disk size: 6108.4 KB)
+0907.333 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 3000 files added (on-disk size: 6108.4 KB)
+0907.346 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (2.3 MB, 10661 files batched, 1001 (3004) added so far); re-opening (prior size: 6108.4 KB)
+0939.519 (0) The time we have been running (939.5) is approaching the resumption interval (937) - increasing resumption interval to 970
+0939.649 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 3100 files added (on-disk size: 7120.4 KB)
+0939.744 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 3200 files added (on-disk size: 7120.4 KB)
+0939.853 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 3300 files added (on-disk size: 7120.4 KB)
+0939.951 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 3400 files added (on-disk size: 7120.4 KB)
+0940.055 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 3500 files added (on-disk size: 7120.4 KB)
+0940.165 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 3600 files added (on-disk size: 7120.4 KB)
+0940.287 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 3700 files added (on-disk size: 7120.4 KB)
+0940.387 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 3800 files added (on-disk size: 7120.4 KB)
+0940.489 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 3900 files added (on-disk size: 7120.4 KB)
+0940.598 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 4000 files added (on-disk size: 7120.4 KB)
+0940.611 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (2.2 MB, 10661 files batched, 1001 (4005) added so far); re-opening (prior size: 7120.4 KB)
+0973.773 (0) The time we have been running (973.7) is approaching the resumption interval (970) - increasing resumption interval to 1004
+0973.914 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 4100 files added (on-disk size: 8113.5 KB)
+0974.012 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 4200 files added (on-disk size: 8113.5 KB)
+0974.111 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 4300 files added (on-disk size: 8113.5 KB)
+0974.210 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 4400 files added (on-disk size: 8113.5 KB)
+0974.308 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 4500 files added (on-disk size: 8113.5 KB)
+0974.405 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 4600 files added (on-disk size: 8113.5 KB)
+0974.505 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 4700 files added (on-disk size: 8113.5 KB)
+0974.608 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 4800 files added (on-disk size: 8113.5 KB)
+0974.705 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 4900 files added (on-disk size: 8113.5 KB)
+0974.809 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 5000 files added (on-disk size: 8113.5 KB)
+0974.824 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (2.6 MB, 10661 files batched, 1001 (5006) added so far); re-opening (prior size: 8113.5 KB)
+1009.571 (0) The time we have been running (1009.5) is approaching the resumption interval (1004) - increasing resumption interval to 1040
+1009.796 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 5100 files added (on-disk size: 9107.3 KB)
+1009.909 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 5200 files added (on-disk size: 9107.3 KB)
+1010.042 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 5300 files added (on-disk size: 9107.3 KB)
+1010.146 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 5400 files added (on-disk size: 9107.3 KB)
+1010.259 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 5500 files added (on-disk size: 9107.3 KB)
+1010.399 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 5600 files added (on-disk size: 9107.3 KB)
+1010.505 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 5700 files added (on-disk size: 9107.3 KB)
+1010.628 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 5800 files added (on-disk size: 9107.3 KB)
+1010.798 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 5900 files added (on-disk size: 9107.3 KB)
+1011.037 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 6000 files added (on-disk size: 9107.3 KB)
+1011.057 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (2.4 MB, 10661 files batched, 1001 (6007) added so far); re-opening (prior size: 9107.3 KB)
+1049.558 (0) The time we have been running (1049.5) is approaching the resumption interval (1040) - increasing resumption interval to 1080
+1049.747 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 6100 files added (on-disk size: 10100.7 KB)
+1049.879 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 6200 files added (on-disk size: 10100.7 KB)
+1049.997 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 6300 files added (on-disk size: 10100.7 KB)
+1050.114 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 6400 files added (on-disk size: 10100.7 KB)
+1050.262 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 6500 files added (on-disk size: 10100.7 KB)
+1050.404 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 6600 files added (on-disk size: 10100.7 KB)
+1050.517 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 6700 files added (on-disk size: 10100.7 KB)
+1050.643 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 6800 files added (on-disk size: 10100.7 KB)
+1050.758 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 6900 files added (on-disk size: 10100.7 KB)
+1050.867 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 7000 files added (on-disk size: 10100.7 KB)
+1050.885 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (2.3 MB, 10661 files batched, 1001 (7008) added so far); re-opening (prior size: 10100.7 KB)
+1089.185 (0) The time we have been running (1089.2) is approaching the resumption interval (1080) - increasing resumption interval to 1120
+1089.365 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 7100 files added (on-disk size: 11094.7 KB)
+1089.490 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 7200 files added (on-disk size: 11094.7 KB)
+1089.605 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 7300 files added (on-disk size: 11094.7 KB)
+1089.727 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 7400 files added (on-disk size: 11094.7 KB)
+1089.839 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 7500 files added (on-disk size: 11094.7 KB)
+1089.961 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 7600 files added (on-disk size: 11094.7 KB)
+1090.072 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 7700 files added (on-disk size: 11094.7 KB)
+1090.187 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 7800 files added (on-disk size: 11094.7 KB)
+1090.302 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 7900 files added (on-disk size: 11094.7 KB)
+1090.419 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 8000 files added (on-disk size: 11094.7 KB)
+1090.437 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (2.1 MB, 10661 files batched, 1001 (8009) added so far); re-opening (prior size: 11094.7 KB)
+1128.687 (0) The time we have been running (1128.7) is approaching the resumption interval (1120) - increasing resumption interval to 1159
+1128.932 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 8100 files added (on-disk size: 12069.8 KB)
+1129.077 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 8200 files added (on-disk size: 12069.8 KB)
+1129.226 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 8300 files added (on-disk size: 12069.8 KB)
+1129.351 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 8400 files added (on-disk size: 12069.8 KB)
+1129.462 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 8500 files added (on-disk size: 12069.8 KB)
+1129.571 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 8600 files added (on-disk size: 12069.8 KB)
+1129.697 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 8700 files added (on-disk size: 12069.8 KB)
+1129.811 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 8800 files added (on-disk size: 12069.8 KB)
+1129.942 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 8900 files added (on-disk size: 12069.8 KB)
+1130.052 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 9000 files added (on-disk size: 12069.8 KB)
+1130.073 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (1.9 MB, 10661 files batched, 1001 (9010) added so far); re-opening (prior size: 12069.8 KB)
+1167.367 (0) The time we have been running (1167.3) is approaching the resumption interval (1159) - increasing resumption interval to 1198
+1167.550 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 9100 files added (on-disk size: 12993.3 KB)
+1167.670 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 9200 files added (on-disk size: 12993.3 KB)
+1167.789 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 9300 files added (on-disk size: 12993.3 KB)
+1167.901 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 9400 files added (on-disk size: 12993.3 KB)
+1168.031 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 9500 files added (on-disk size: 12993.3 KB)
+1168.146 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 9600 files added (on-disk size: 12993.3 KB)
+1168.259 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 9700 files added (on-disk size: 12993.3 KB)
+1168.374 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 9800 files added (on-disk size: 12993.3 KB)
+1168.487 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 9900 files added (on-disk size: 12993.3 KB)
+1168.601 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 10000 files added (on-disk size: 12993.3 KB)
+1168.622 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (2 MB, 10661 files batched, 1001 (10011) added so far); re-opening (prior size: 12993.3 KB)
+1204.273 (0) The time we have been running (1204.2) is approaching the resumption interval (1198) - increasing resumption interval to 1235
+1204.469 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 10100 files added (on-disk size: 13930.5 KB)
+1204.585 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 10200 files added (on-disk size: 13930.5 KB)
+1204.700 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 10300 files added (on-disk size: 13930.5 KB)
+1204.818 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 10400 files added (on-disk size: 13930.5 KB)
+1204.949 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 10500 files added (on-disk size: 13930.5 KB)
+1205.058 (0) Zip: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.tmp: 10600 files added (on-disk size: 13930.5 KB)
+1230.350 (0) The time we have been running (1230.3) is approaching the resumption interval (1235) - increasing resumption interval to 1261
+1230.501 (0) Creating zip file manifest (backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.list-temp.tmp)
+1230.562 (0) Successfully created zip file manifest (size: 1210813)
+1230.775 (0) Created others zip (0) - 14970.2 KB in 394.7 s (37.9 KB/s) (sha1: 6afd7cfe07eeb661109c035cca2358b2577d6062, sha256: a417e42499b63eb08234b149b3a158f6bbe9b29852dea4964a832f4badf868dd)
+1230.815 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+1230.823 (0) No remote despatch: user chose no remote backup service
+1230.831 (0) Recording as successfully uploaded: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip
+1230.850 (0) Deleting zip manifest (backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip.list.tmp)
+1230.866 (0) Retain: beginning examination of existing backup sets; user setting: retain_files=2, retain_db=2
+1230.875 (0) Number of backup sets in history: 2; groups (db): 1
+1230.883 (0) Examining (for databases) backup set with group_id=0, nonce=e6f2a30cbfea, datestamp=1755793762 (Aug 21 2025 16:29:22)
+1230.892 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+1230.900 (0) Examining (for databases) backup set with group_id=0, nonce=160ab14347db, datestamp=1745949095 (Apr 29 2025 17:51:35)
+1230.900 (0) This backup set (1745949095) was an 'Always Keep' backup, and we have not yet reached any retain limits, so it should be counted in the count of how many have been retained for purposes of the 'how many to retain' count. It will not be pruned. Skipping.
+1230.900 (0) Number of backup sets in history: 2; groups (files): 1
+1230.910 (0) Examining (for files) backup set with nonce=e6f2a30cbfea, datestamp=1755793762 (Aug 21 2025 16:29:22)
+1230.910 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+1230.919 (0) Examining (for files) backup set with nonce=160ab14347db, datestamp=1745949095 (Apr 29 2025 17:51:35)
+1230.919 (0) This backup set (1745949095) was an 'Always Keep' backup, and we have not yet reached any retain limits, so it should be counted in the count of how many have been retained for purposes of the 'how many to retain' count. It will not be pruned. Skipping.
+1230.919 (0) This backup set (1745949095) was an 'Always Keep' backup, and we have not yet reached any retain limits, so it should be counted in the count of how many have been retained for purposes of the 'how many to retain' count. It will not be pruned. Skipping.
+1230.919 (0) This backup set (1745949095) was an 'Always Keep' backup, and we have not yet reached any retain limits, so it should be counted in the count of how many have been retained for purposes of the 'how many to retain' count. It will not be pruned. Skipping.
+1230.919 (0) This backup set (1745949095) was an 'Always Keep' backup, and we have not yet reached any retain limits, so it should be counted in the count of how many have been retained for purposes of the 'how many to retain' count. It will not be pruned. Skipping.
+1230.919 (0) This backup set (1745949095) was an 'Always Keep' backup, and we have not yet reached any retain limits, so it should be counted in the count of how many have been retained for purposes of the 'how many to retain' count. It will not be pruned. Skipping.
+1230.919 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+1230.919 (0) Retain: saving new backup history (sets now: 2) and finishing retain operation
+1230.977 (0) Saving backup status to database (elements: 11)
+1230.997 (0) Beginning creation of database dump (WordPress DB)
+1231.008 (0) SQL compatibility mode is: NO_ZERO_IN_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION
+1231.105 (0) Table wp_options: Total expected rows (approximate): 1109
+1231.210 (0) Table wp_options: Rows added in this batch (next record: 136985): 1077 (uncompressed bytes in this segment=2607697) in 0.12 seconds
+1231.253 (0) The time we have been running (1231.2) is approaching the resumption interval (1261) - increasing resumption interval to 1262
+1231.279 (0) Table wp_options: finishing file(s) (2, 435.2 KB)
+1231.307 (0) Table wp_users: Total expected rows (via COUNT): 4
+1231.314 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+1231.331 (0) Table wp_users: Rows added in this batch (next record: 4): 4 (uncompressed bytes in this segment=2410) in 0.03 seconds
+1231.361 (0) Table wp_users: finishing file(s) (2, 1.1 KB)
+1231.406 (0) Table wp_usermeta: Total expected rows (via COUNT): 93
+1231.413 (0) Table is relatively small; fetch_rows will thus be: 100 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+1231.439 (0) Table wp_usermeta: Rows added in this batch (next record: 151): 93 (uncompressed bytes in this segment=86827) in 0.04 seconds
+1231.481 (0) Table wp_usermeta: finishing file(s) (2, 8 KB)
+1231.519 (0) Table wp_actionscheduler_actions: Total expected rows (via COUNT): 82
+1231.526 (0) Table is relatively small; fetch_rows will thus be: 100 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+1231.535 (0) Table wp_actionscheduler_actions: Rows added in this batch (next record: 2096): 82 (uncompressed bytes in this segment=36700) in 0.03 seconds
+1231.581 (0) Table wp_actionscheduler_actions: finishing file(s) (2, 3.5 KB)
+1231.608 (0) Table wp_actionscheduler_claims: Total expected rows (via COUNT): 0
+1231.626 (0) Table wp_actionscheduler_claims: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=623) in 0.02 seconds
+1231.668 (0) Table wp_actionscheduler_claims: finishing file(s) (2, 0.4 KB)
+1231.709 (0) Table wp_actionscheduler_groups: Total expected rows (via COUNT): 8
+1231.717 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+1231.734 (0) Table wp_actionscheduler_groups: Rows added in this batch (next record: 8): 8 (uncompressed bytes in this segment=868) in 0.03 seconds
+1231.779 (0) Table wp_actionscheduler_groups: finishing file(s) (2, 0.5 KB)
+1231.813 (0) Table wp_actionscheduler_logs: Total expected rows (via COUNT): 214
+1231.820 (0) Table is relatively small; fetch_rows will thus be: 250 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+1231.838 (0) Table wp_actionscheduler_logs: Rows added in this batch (next record: 6241): 214 (uncompressed bytes in this segment=20529) in 0.03 seconds
+1231.872 (0) Table wp_actionscheduler_logs: finishing file(s) (2, 2.7 KB)
+1231.914 (0) Table wp_commentmeta: Total expected rows (via COUNT): 0
+1231.928 (0) Table wp_commentmeta: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=721) in 0.03 seconds
+1231.975 (0) Table wp_commentmeta: finishing file(s) (2, 0.4 KB)
+1232.005 (0) Table wp_comments: Total expected rows (via COUNT): 1
+1232.012 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+1232.031 (0) Table wp_comments: Rows added in this batch (next record: 1): 1 (uncompressed bytes in this segment=2341) in 0.03 seconds
+1232.061 (0) The time we have been running (1232) is approaching the resumption interval (1262) - increasing resumption interval to 1263
+1232.090 (0) Table wp_comments: finishing file(s) (2, 0.8 KB)
+1232.129 (0) Table wp_links: Total expected rows (via COUNT): 0
+1232.150 (0) Table wp_links: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1496) in 0.04 seconds
+1232.187 (0) Table wp_links: finishing file(s) (2, 0.5 KB)
+1232.226 (0) Table wp_postmeta: Total expected rows (via COUNT): 440
+1232.233 (0) Table is relatively small; fetch_rows will thus be: 500 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+1232.258 (0) Table wp_postmeta: Rows added in this batch (next record: 472): 440 (uncompressed bytes in this segment=285155) in 0.05 seconds
+1232.297 (0) Table wp_postmeta: finishing file(s) (2, 21.4 KB)
+1232.361 (0) Table wp_posts: Total expected rows (via COUNT): 331
+1232.369 (0) Table is relatively small; fetch_rows will thus be: 500 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+1232.420 (0) Table wp_posts: Rows added in this batch (next record: 362): 331 (uncompressed bytes in this segment=1755534) in 0.10 seconds
+1232.462 (0) Table wp_posts: finishing file(s) (2, 169.5 KB)
+1232.489 (0) Table wp_term_relationships: Total expected rows (approximate): 236
+1232.514 (0) Table wp_term_relationships: Rows added in this batch (next record: 100000): 236 (uncompressed bytes in this segment=4114) in 0.03 seconds
+1232.549 (0) Table wp_term_relationships: finishing file(s) (2, 1 KB)
+1232.588 (0) Table wp_term_taxonomy: Total expected rows (via COUNT): 34
+1232.596 (0) Table is relatively small; fetch_rows will thus be: 50 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+1232.624 (0) Table wp_term_taxonomy: Rows added in this batch (next record: 38): 34 (uncompressed bytes in this segment=2527) in 0.05 seconds
+1232.671 (0) Table wp_term_taxonomy: finishing file(s) (2, 0.8 KB)
+1232.735 (0) Table wp_termmeta: Total expected rows (via COUNT): 2
+1232.742 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+1232.762 (0) Table wp_termmeta: Rows added in this batch (next record: 2): 2 (uncompressed bytes in this segment=1317) in 0.04 seconds
+1232.810 (0) Table wp_termmeta: finishing file(s) (2, 0.6 KB)
+1232.848 (0) Table wp_terms: Total expected rows (via COUNT): 34
+1232.856 (0) Table is relatively small; fetch_rows will thus be: 50 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+1232.876 (0) Table wp_terms: Rows added in this batch (next record: 38): 34 (uncompressed bytes in this segment=2050) in 0.03 seconds
+1232.915 (0) Table wp_terms: finishing file(s) (2, 0.8 KB)
+1232.972 (0) Table wp_ce4wp_abandoned_checkout: Total expected rows (via COUNT): 0
+1232.992 (0) Table wp_ce4wp_abandoned_checkout: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1339) in 0.05 seconds
+1233.043 (0) The time we have been running (1233) is approaching the resumption interval (1263) - increasing resumption interval to 1264
+1233.081 (0) Table wp_ce4wp_abandoned_checkout: finishing file(s) (2, 0.5 KB)
+1233.129 (0) Table wp_ce4wp_contacts: Total expected rows (via COUNT): 0
+1233.140 (0) Table wp_ce4wp_contacts: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=946) in 0.03 seconds
+1233.188 (0) Table wp_ce4wp_contacts: finishing file(s) (2, 0.4 KB)
+1233.253 (0) Table wp_jetpack_sync_queue: Total expected rows (via COUNT): 0
+1233.261 (0) Table wp_jetpack_sync_queue: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=942) in 0.04 seconds
+1233.307 (0) Table wp_jetpack_sync_queue: finishing file(s) (2, 0.4 KB)
+1233.353 (0) Table wp_rank_math_internal_links: Total expected rows (via COUNT): 0
+1233.362 (0) Table wp_rank_math_internal_links: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=786) in 0.03 seconds
+1233.404 (0) Table wp_rank_math_internal_links: finishing file(s) (2, 0.4 KB)
+1233.453 (0) Table wp_rank_math_internal_meta: Total expected rows (via COUNT): 0
+1233.470 (0) Table wp_rank_math_internal_meta: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=637) in 0.04 seconds
+1233.512 (0) Table wp_rank_math_internal_meta: finishing file(s) (2, 0.3 KB)
+1233.538 (0) Table wp_simply_static_pages: Total expected rows (approximate): 5669
+1233.886 (0) Table wp_simply_static_pages: Rows added in this batch (next record: 66039): 5897 (uncompressed bytes in this segment=2591970) in 0.35 seconds
+1233.924 (0) Table wp_simply_static_pages: finishing file(s) (2, 203.2 KB)
+1233.973 (0) Table wp_trp_dictionary_en_us_az: Total expected rows (approximate): 1754
+1234.004 (0) Table wp_trp_dictionary_en_us_az: Rows added in this batch (next record: 1814): 1763 (uncompressed bytes in this segment=170512) in 0.05 seconds
+1234.057 (0) The time we have been running (1234) is approaching the resumption interval (1264) - increasing resumption interval to 1265
+1234.091 (0) Table wp_trp_dictionary_en_us_az: finishing file(s) (2, 48.8 KB)
+1234.156 (0) Table wp_trp_gettext_az: Total expected rows (approximate): 4695
+1234.217 (0) Table wp_trp_gettext_az: Rows added in this batch (next record: 4669): 4669 (uncompressed bytes in this segment=413305) in 0.10 seconds
+1234.262 (0) Table wp_trp_gettext_az: finishing file(s) (2, 105.8 KB)
+1234.326 (0) Table wp_trp_gettext_en_us: Total expected rows (approximate): 5164
+1234.394 (0) Table wp_trp_gettext_en_us: Rows added in this batch (next record: 5228): 5228 (uncompressed bytes in this segment=352305) in 0.10 seconds
+1234.444 (0) Table wp_trp_gettext_en_us: finishing file(s) (2, 81.5 KB)
+1234.510 (0) Table wp_trp_gettext_original_meta: Total expected rows (via COUNT): 0
+1234.530 (0) Table wp_trp_gettext_original_meta: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=831) in 0.05 seconds
+1234.587 (0) Table wp_trp_gettext_original_meta: finishing file(s) (2, 0.4 KB)
+1234.617 (0) Table wp_trp_gettext_original_strings: Total expected rows (approximate): 5211
+1234.711 (0) Table wp_trp_gettext_original_strings: Rows added in this batch (next record: 5222): 5222 (uncompressed bytes in this segment=369692) in 0.10 seconds
+1234.779 (0) Table wp_trp_gettext_original_strings: finishing file(s) (2, 67.5 KB)
+1234.868 (0) Table wp_trp_original_meta: Total expected rows (approximate): 1337
+1234.896 (0) Table wp_trp_original_meta: Rows added in this batch (next record: 1367): 1367 (uncompressed bytes in this segment=53208) in 0.06 seconds
+1234.945 (0) Table wp_trp_original_meta: finishing file(s) (2, 7.9 KB)
+1234.972 (0) Table wp_trp_original_strings: Total expected rows (approximate): 1755
+1235.005 (0) Table wp_trp_original_strings: Rows added in this batch (next record: 1764): 1764 (uncompressed bytes in this segment=103019) in 0.04 seconds
+1235.043 (0) The time we have been running (1235) is approaching the resumption interval (1265) - increasing resumption interval to 1266
+1235.077 (0) Table wp_trp_original_strings: finishing file(s) (2, 27.4 KB)
+1235.118 (0) Table wp_trp_slug_originals: Total expected rows (via COUNT): 3
+1235.126 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+1235.145 (0) Table wp_trp_slug_originals: Rows added in this batch (next record: 3): 3 (uncompressed bytes in this segment=782) in 0.04 seconds
+1235.191 (0) Table wp_trp_slug_originals: finishing file(s) (2, 0.4 KB)
+1235.221 (0) Table wp_trp_slug_translations: Total expected rows (via COUNT): 0
+1235.239 (0) Table wp_trp_slug_translations: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=945) in 0.02 seconds
+1235.278 (0) Table wp_trp_slug_translations: finishing file(s) (2, 0.5 KB)
+1235.319 (0) Table wp_wc_admin_note_actions: Total expected rows (via COUNT): 128
+1235.327 (0) Table is relatively small; fetch_rows will thus be: 250 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+1235.359 (0) Table wp_wc_admin_note_actions: Rows added in this batch (next record: 23107): 128 (uncompressed bytes in this segment=25813) in 0.05 seconds
+1235.465 (0) Table wp_wc_admin_note_actions: finishing file(s) (2, 4.5 KB)
+1235.507 (0) Table wp_wc_admin_notes: Total expected rows (via COUNT): 96
+1235.515 (0) Table is relatively small; fetch_rows will thus be: 100 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+1235.536 (0) Table wp_wc_admin_notes: Rows added in this batch (next record: 98): 96 (uncompressed bytes in this segment=47177) in 0.05 seconds
+1235.588 (0) Table wp_wc_admin_notes: finishing file(s) (2, 11 KB)
+1235.616 (0) Table wp_wc_category_lookup: Total expected rows (approximate): 1
+1235.634 (0) Table wp_wc_category_lookup: Rows added in this batch (next record: 1000): 1 (uncompressed bytes in this segment=581) in 0.02 seconds
+1235.670 (0) Table wp_wc_category_lookup: finishing file(s) (2, 0.3 KB)
+1235.715 (0) Table wp_wc_customer_lookup: Total expected rows (via COUNT): 0
+1235.735 (0) Table wp_wc_customer_lookup: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1434) in 0.04 seconds
+1235.774 (0) Table wp_wc_customer_lookup: finishing file(s) (2, 0.5 KB)
+1235.819 (0) Table wp_wc_download_log: Total expected rows (via COUNT): 0
+1235.827 (0) Table wp_wc_download_log: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=757) in 0.03 seconds
+1235.858 (0) Table wp_wc_download_log: finishing file(s) (2, 0.4 KB)
+1235.899 (0) Table wp_wc_order_addresses: Total expected rows (via COUNT): 0
+1235.907 (0) Table wp_wc_order_addresses: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1569) in 0.02 seconds
+1235.948 (0) Table wp_wc_order_addresses: finishing file(s) (2, 0.5 KB)
+1235.972 (0) Table wp_wc_order_coupon_lookup: Total expected rows (approximate): 0
+1235.981 (0) Table wp_wc_order_coupon_lookup: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=709) in 0.01 seconds
+1236.039 (0) The time we have been running (1236) is approaching the resumption interval (1266) - increasing resumption interval to 1267
+1236.057 (0) Table wp_wc_order_coupon_lookup: finishing file(s) (2, 0.4 KB)
+1236.100 (0) Table wp_wc_order_operational_data: Total expected rows (via COUNT): 0
+1236.108 (0) Table wp_wc_order_operational_data: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1603) in 0.02 seconds
+1236.141 (0) Table wp_wc_order_operational_data: finishing file(s) (2, 0.6 KB)
+1236.168 (0) Table wp_wc_order_product_lookup: Total expected rows (approximate): 0
+1236.177 (0) Table wp_wc_order_product_lookup: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=1289) in 0.01 seconds
+1236.208 (0) Table wp_wc_order_product_lookup: finishing file(s) (2, 0.5 KB)
+1236.235 (0) Table wp_wc_order_stats: Total expected rows (via COUNT): 0
+1236.243 (0) Table wp_wc_order_stats: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1241) in 0.01 seconds
+1236.278 (0) Table wp_wc_order_stats: finishing file(s) (2, 0.5 KB)
+1236.304 (0) Table wp_wc_order_tax_lookup: Total expected rows (approximate): 0
+1236.326 (0) Table wp_wc_order_tax_lookup: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=791) in 0.02 seconds
+1236.357 (0) Table wp_wc_order_tax_lookup: finishing file(s) (2, 0.4 KB)
+1236.386 (0) Table wp_wc_orders: Total expected rows (via COUNT): 0
+1236.395 (0) Table wp_wc_orders: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1896) in 0.01 seconds
+1236.428 (0) Table wp_wc_orders: finishing file(s) (2, 0.6 KB)
+1236.471 (0) Table wp_wc_orders_meta: Total expected rows (via COUNT): 0
+1236.488 (0) Table wp_wc_orders_meta: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=787) in 0.03 seconds
+1236.521 (0) Table wp_wc_orders_meta: finishing file(s) (2, 0.4 KB)
+1236.554 (0) Table wp_wc_product_attributes_lookup: Total expected rows (approximate): 0
+1236.586 (0) Table wp_wc_product_attributes_lookup: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=872) in 0.03 seconds
+1236.624 (0) Table wp_wc_product_attributes_lookup: finishing file(s) (2, 0.4 KB)
+1236.669 (0) Table wp_wc_product_download_directories: Total expected rows (via COUNT): 2
+1236.677 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+1236.693 (0) Table wp_wc_product_download_directories: Rows added in this batch (next record: 2): 2 (uncompressed bytes in this segment=995) in 0.04 seconds
+1236.733 (0) Table wp_wc_product_download_directories: finishing file(s) (2, 0.5 KB)
+1236.789 (0) Table wp_wc_product_meta_lookup: Total expected rows (via COUNT): 0
+1236.807 (0) Table wp_wc_product_meta_lookup: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1561) in 0.04 seconds
+1236.838 (0) Table wp_wc_product_meta_lookup: finishing file(s) (2, 0.6 KB)
+1236.866 (0) Table wp_wc_rate_limits: Total expected rows (via COUNT): 0
+1236.874 (0) Table wp_wc_rate_limits: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=710) in 0.01 seconds
+1236.906 (0) Table wp_wc_rate_limits: finishing file(s) (2, 0.4 KB)
+1236.936 (0) Table wp_wc_reserved_stock: Total expected rows (approximate): 0
+1236.956 (0) Table wp_wc_reserved_stock: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=657) in 0.02 seconds
+1236.992 (0) Table wp_wc_reserved_stock: finishing file(s) (2, 0.4 KB)
+1237.019 (0) Table wp_wc_tax_rate_classes: Total expected rows (via COUNT): 2
+1237.026 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+1237.043 (0) Table wp_wc_tax_rate_classes: Rows added in this batch (next record: 2): 2 (uncompressed bytes in this segment=852) in 0.03 seconds
+1237.077 (0) The time we have been running (1237.1) is approaching the resumption interval (1267) - increasing resumption interval to 1268
+1237.107 (0) Table wp_wc_tax_rate_classes: finishing file(s) (2, 0.4 KB)
+1237.152 (0) Table wp_wc_webhooks: Total expected rows (via COUNT): 0
+1237.168 (0) Table wp_wc_webhooks: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1325) in 0.03 seconds
+1237.202 (0) Table wp_wc_webhooks: finishing file(s) (2, 0.5 KB)
+1237.254 (0) Table wp_woocommerce_api_keys: Total expected rows (via COUNT): 0
+1237.264 (0) Table wp_woocommerce_api_keys: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1170) in 0.03 seconds
+1237.348 (0) Table wp_woocommerce_api_keys: finishing file(s) (2, 0.5 KB)
+1237.404 (0) Table wp_woocommerce_attribute_taxonomies: Total expected rows (via COUNT): 0
+1237.440 (0) Table wp_woocommerce_attribute_taxonomies: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1042) in 0.06 seconds
+1237.626 (0) Table wp_woocommerce_attribute_taxonomies: finishing file(s) (2, 0.4 KB)
+1238.181 (0) Table wp_woocommerce_downloadable_product_permissions: Total expected rows (via COUNT): 0
+1238.243 (0) Table wp_woocommerce_downloadable_product_permissions: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1606) in 0.11 seconds
+1238.318 (0) The time we have been running (1238.3) is approaching the resumption interval (1268) - increasing resumption interval to 1269
+1238.685 (0) Table wp_woocommerce_downloadable_product_permissions: finishing file(s) (2, 0.5 KB)
+1238.785 (0) Table wp_woocommerce_log: Total expected rows (via COUNT): 0
+1238.800 (0) Table wp_woocommerce_log: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=781) in 0.06 seconds
+1238.872 (0) Table wp_woocommerce_log: finishing file(s) (2, 0.4 KB)
+1238.925 (0) Table wp_woocommerce_order_itemmeta: Total expected rows (via COUNT): 0
+1238.951 (0) Table wp_woocommerce_order_itemmeta: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=807) in 0.04 seconds
+1239.018 (0) Table wp_woocommerce_order_itemmeta: finishing file(s) (2, 0.4 KB)
+1239.082 (0) Table wp_woocommerce_order_items: Total expected rows (via COUNT): 0
+1239.118 (0) Table wp_woocommerce_order_items: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=775) in 0.06 seconds
+1239.171 (0) The time we have been running (1239.1) is approaching the resumption interval (1269) - increasing resumption interval to 1270
+1239.223 (0) Table wp_woocommerce_order_items: finishing file(s) (2, 0.4 KB)
+1239.300 (0) Table wp_woocommerce_payment_tokenmeta: Total expected rows (via COUNT): 0
+1239.326 (0) Table wp_woocommerce_payment_tokenmeta: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=834) in 0.07 seconds
+1239.414 (0) Table wp_woocommerce_payment_tokenmeta: finishing file(s) (2, 0.4 KB)
+1239.476 (0) Table wp_woocommerce_payment_tokens: Total expected rows (via COUNT): 0
+1239.505 (0) Table wp_woocommerce_payment_tokens: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=899) in 0.06 seconds
+1239.556 (0) Table wp_woocommerce_payment_tokens: finishing file(s) (2, 0.4 KB)
+1239.613 (0) Table wp_woocommerce_sessions: Total expected rows (via COUNT): 1
+1239.623 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+1239.645 (0) Table wp_woocommerce_sessions: Rows added in this batch (next record: 56): 1 (uncompressed bytes in this segment=1664) in 0.05 seconds
+1239.693 (0) Table wp_woocommerce_sessions: finishing file(s) (2, 0.7 KB)
+1239.746 (0) Table wp_woocommerce_shipping_zone_locations: Total expected rows (via COUNT): 0
+1239.787 (0) Table wp_woocommerce_shipping_zone_locations: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=902) in 0.07 seconds
+1239.841 (0) Table wp_woocommerce_shipping_zone_locations: finishing file(s) (2, 0.4 KB)
+1239.889 (0) Table wp_woocommerce_shipping_zone_methods: Total expected rows (via COUNT): 0
+1239.897 (0) Table wp_woocommerce_shipping_zone_methods: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=785) in 0.02 seconds
+1239.931 (0) Table wp_woocommerce_shipping_zone_methods: finishing file(s) (2, 0.4 KB)
+1239.970 (0) Table wp_woocommerce_shipping_zones: Total expected rows (via COUNT): 0
+1239.978 (0) Table wp_woocommerce_shipping_zones: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=647) in 0.02 seconds
+1240.030 (0) The time we have been running (1240) is approaching the resumption interval (1270) - increasing resumption interval to 1271
+1240.047 (0) Table wp_woocommerce_shipping_zones: finishing file(s) (2, 0.4 KB)
+1240.101 (0) Table wp_woocommerce_tax_rate_locations: Total expected rows (via COUNT): 0
+1240.110 (0) Table wp_woocommerce_tax_rate_locations: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=884) in 0.04 seconds
+1240.149 (0) Table wp_woocommerce_tax_rate_locations: finishing file(s) (2, 0.4 KB)
+1240.195 (0) Table wp_woocommerce_tax_rates: Total expected rows (via COUNT): 0
+1240.206 (0) Table wp_woocommerce_tax_rates: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1393) in 0.03 seconds
+1240.244 (0) Table wp_woocommerce_tax_rates: finishing file(s) (2, 0.5 KB)
+1240.293 (0) Table wp_wpbot_response: Total expected rows (via COUNT): 1
+1240.301 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+1240.320 (0) Table wp_wpbot_response: Rows added in this batch (next record: 1): 1 (uncompressed bytes in this segment=2808) in 0.05 seconds
+1240.368 (0) Table wp_wpbot_response: finishing file(s) (2, 0.7 KB)
+1240.417 (0) Table wp_wpbot_sessions: Total expected rows (via COUNT): 1
+1240.424 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+1240.434 (0) Table wp_wpbot_sessions: Rows added in this batch (next record: 1): 1 (uncompressed bytes in this segment=514) in 0.04 seconds
+1240.471 (0) Table wp_wpbot_sessions: finishing file(s) (2, 0.3 KB)
+1240.524 (0) Table wp_wpforms_logs: Total expected rows (via COUNT): 11
+1240.532 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+1240.546 (0) Table wp_wpforms_logs: Rows added in this batch (next record: 11): 11 (uncompressed bytes in this segment=2075) in 0.05 seconds
+1240.595 (0) Table wp_wpforms_logs: finishing file(s) (2, 0.6 KB)
+1240.663 (0) Table wp_wpforms_payment_meta: Total expected rows (via COUNT): 0
+1240.682 (0) Table wp_wpforms_payment_meta: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=775) in 0.05 seconds
+1240.760 (0) Table wp_wpforms_payment_meta: finishing file(s) (2, 0.4 KB)
+1240.818 (0) Table wp_wpforms_payments: Total expected rows (via COUNT): 0
+1240.840 (0) Table wp_wpforms_payments: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=2178) in 0.03 seconds
+1240.883 (0) Table wp_wpforms_payments: finishing file(s) (2, 0.6 KB)
+1240.923 (0) Table wp_wpforms_tasks_meta: Total expected rows (via COUNT): 5
+1240.933 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+1240.952 (0) Table wp_wpforms_tasks_meta: Rows added in this batch (next record: 7): 5 (uncompressed bytes in this segment=1082) in 0.05 seconds
+1241.005 (0) Table wp_wpforms_tasks_meta: finishing file(s) (2, 0.5 KB)
+1241.033 (0) Table wp_wpwbot_index: Total expected rows (approximate): 0
+1241.069 (0) Table wp_wpwbot_index: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=977) in 0.04 seconds
+1241.107 (0) The time we have been running (1241.1) is approaching the resumption interval (1271) - increasing resumption interval to 1272
+1241.144 (0) Table wp_wpwbot_index: finishing file(s) (2, 0.4 KB)
+1241.188 (0) Table wp_yoast_indexable: Total expected rows (via COUNT): 40
+1241.197 (0) Table is relatively small; fetch_rows will thus be: 50 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+1241.219 (0) Table wp_yoast_indexable: Rows added in this batch (next record: 42): 40 (uncompressed bytes in this segment=28013) in 0.05 seconds
+1241.275 (0) Table wp_yoast_indexable: finishing file(s) (2, 5 KB)
+1241.302 (0) Table wp_yoast_indexable_hierarchy: Total expected rows (approximate): 38
+1241.357 (0) Table wp_yoast_indexable_hierarchy: Rows added in this batch (next record: 1000): 38 (uncompressed bytes in this segment=1385) in 0.06 seconds
+1241.397 (0) Table wp_yoast_indexable_hierarchy: finishing file(s) (2, 0.5 KB)
+1241.441 (0) Table wp_yoast_migrations: Total expected rows (via COUNT): 24
+1241.449 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+1241.472 (0) Table wp_yoast_migrations: Rows added in this batch (next record: 24): 24 (uncompressed bytes in this segment=1284) in 0.05 seconds
+1241.512 (0) Table wp_yoast_migrations: finishing file(s) (2, 0.6 KB)
+1241.538 (0) Table wp_yoast_primary_term: Total expected rows (via COUNT): 0
+1241.560 (0) Table wp_yoast_primary_term: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=864) in 0.03 seconds
+1241.593 (0) Table wp_yoast_primary_term: finishing file(s) (2, 0.4 KB)
+1241.624 (0) Table wp_yoast_seo_links: Total expected rows (via COUNT): 117
+1241.632 (0) Table is relatively small; fetch_rows will thus be: 200 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+1241.654 (0) Table wp_yoast_seo_links: Rows added in this batch (next record: 182): 117 (uncompressed bytes in this segment=22912) in 0.04 seconds
+1241.690 (0) Table wp_yoast_seo_links: finishing file(s) (2, 3 KB)
+1241.698 (0) PHP event: code E_WARNING: filemtime(): stat failed for C:\Users\Tobyling\Local Sites\doublegracewebcom\app\public/wp-content/updraft/backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db.gz (line 1923, C:\Users\Tobyling\Local Sites\doublegracewebcom\app\public\wp-content\plugins\updraftplus\backup.php)
+1241.711 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_options.table.tmpr136986.gz (1/77/fopen): adding to final database dump
+1241.742 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_options.table.gz (2/77/fopen): adding to final database dump
+1241.756 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_users.table.tmpr5.gz (3/77/fopen): adding to final database dump
+1241.776 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_users.table.gz (4/77/fopen): adding to final database dump
+1241.793 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_usermeta.table.tmpr152.gz (5/77/fopen): adding to final database dump
+1241.804 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_usermeta.table.gz (6/77/fopen): adding to final database dump
+1241.812 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_actionscheduler_actions.table.tmpr2097.gz (7/77/fopen): adding to final database dump
+1241.821 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_actionscheduler_actions.table.gz (8/77/fopen): adding to final database dump
+1241.829 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_actionscheduler_claims.table.tmpr0.gz (9/77/fopen): adding to final database dump
+1241.838 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_actionscheduler_claims.table.gz (10/77/fopen): adding to final database dump
+1241.845 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_actionscheduler_groups.table.tmpr9.gz (11/77/fopen): adding to final database dump
+1241.854 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_actionscheduler_groups.table.gz (12/77/fopen): adding to final database dump
+1241.862 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_actionscheduler_logs.table.tmpr6242.gz (13/77/fopen): adding to final database dump
+1241.871 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_actionscheduler_logs.table.gz (14/77/fopen): adding to final database dump
+1241.879 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_commentmeta.table.tmpr0.gz (15/77/fopen): adding to final database dump
+1241.886 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_commentmeta.table.gz (16/77/fopen): adding to final database dump
+1241.893 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_comments.table.tmpr2.gz (17/77/fopen): adding to final database dump
+1241.901 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_comments.table.gz (18/77/fopen): adding to final database dump
+1241.908 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_links.table.tmpr0.gz (19/77/fopen): adding to final database dump
+1241.916 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_links.table.gz (20/77/fopen): adding to final database dump
+1241.924 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_postmeta.table.tmpr473.gz (21/77/fopen): adding to final database dump
+1241.934 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_postmeta.table.gz (22/77/fopen): adding to final database dump
+1241.943 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_posts.table.tmpr363.gz (23/77/fopen): adding to final database dump
+1241.961 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_posts.table.gz (24/77/fopen): adding to final database dump
+1241.969 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_term_relationships.table.tmpr100001.gz (25/77/fopen): adding to final database dump
+1241.976 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_term_relationships.table.gz (26/77/fopen): adding to final database dump
+1241.985 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_term_taxonomy.table.tmpr39.gz (27/77/fopen): adding to final database dump
+1241.993 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_term_taxonomy.table.gz (28/77/fopen): adding to final database dump
+1242.002 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_termmeta.table.tmpr3.gz (29/77/fopen): adding to final database dump
+1242.011 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_termmeta.table.gz (30/77/fopen): adding to final database dump
+1242.019 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_terms.table.tmpr39.gz (31/77/fopen): adding to final database dump
+1242.027 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_terms.table.gz (32/77/fopen): adding to final database dump
+1242.035 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_ce4wp_abandoned_checkout.table.tmpr0.gz (33/77/fopen): adding to final database dump
+1242.044 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_ce4wp_abandoned_checkout.table.gz (34/77/fopen): adding to final database dump
+1242.052 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_ce4wp_contacts.table.tmpr0.gz (35/77/fopen): adding to final database dump
+1242.060 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_ce4wp_contacts.table.gz (36/77/fopen): adding to final database dump
+1242.067 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_jetpack_sync_queue.table.tmpr0.gz (37/77/fopen): adding to final database dump
+1242.076 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_jetpack_sync_queue.table.gz (38/77/fopen): adding to final database dump
+1242.087 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_rank_math_internal_links.table.tmpr0.gz (39/77/fopen): adding to final database dump
+1242.097 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_rank_math_internal_links.table.gz (40/77/fopen): adding to final database dump
+1242.109 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_rank_math_internal_meta.table.tmpr0.gz (41/77/fopen): adding to final database dump
+1242.122 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_rank_math_internal_meta.table.gz (42/77/fopen): adding to final database dump
+1242.130 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_simply_static_pages.table.tmpr66040.gz (43/77/fopen): adding to final database dump
+1242.147 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_simply_static_pages.table.gz (44/77/fopen): adding to final database dump
+1242.154 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_trp_dictionary_en_us_az.table.tmpr1815.gz (45/77/fopen): adding to final database dump
+1242.164 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_trp_dictionary_en_us_az.table.gz (46/77/fopen): adding to final database dump
+1242.173 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_trp_gettext_az.table.tmpr4670.gz (47/77/fopen): adding to final database dump
+1242.185 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_trp_gettext_az.table.gz (48/77/fopen): adding to final database dump
+1242.193 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_trp_gettext_en_us.table.tmpr5229.gz (49/77/fopen): adding to final database dump
+1242.204 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_trp_gettext_en_us.table.gz (50/77/fopen): adding to final database dump
+1242.212 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_trp_gettext_original_meta.table.tmpr0.gz (51/77/fopen): adding to final database dump
+1242.220 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_trp_gettext_original_meta.table.gz (52/77/fopen): adding to final database dump
+1242.232 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_trp_gettext_original_strings.table.tmpr5223.gz (53/77/fopen): adding to final database dump
+1242.251 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_trp_gettext_original_strings.table.gz (54/77/fopen): adding to final database dump
+1242.263 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_trp_original_meta.table.tmpr1368.gz (55/77/fopen): adding to final database dump
+1242.271 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_trp_original_meta.table.gz (56/77/fopen): adding to final database dump
+1242.279 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_trp_original_strings.table.tmpr1765.gz (57/77/fopen): adding to final database dump
+1242.290 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_trp_original_strings.table.gz (58/77/fopen): adding to final database dump
+1242.299 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_trp_slug_originals.table.tmpr4.gz (59/77/fopen): adding to final database dump
+1242.311 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_trp_slug_originals.table.gz (60/77/fopen): adding to final database dump
+1242.321 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_trp_slug_translations.table.tmpr0.gz (61/77/fopen): adding to final database dump
+1242.330 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_trp_slug_translations.table.gz (62/77/fopen): adding to final database dump
+1242.340 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_wc_admin_note_actions.table.tmpr23108.gz (63/77/fopen): adding to final database dump
+1242.349 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_wc_admin_note_actions.table.gz (64/77/fopen): adding to final database dump
+1242.358 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_wc_admin_notes.table.tmpr99.gz (65/77/fopen): adding to final database dump
+1242.370 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_wc_admin_notes.table.gz (66/77/fopen): adding to final database dump
+1242.378 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_wc_category_lookup.table.tmpr1001.gz (67/77/fopen): adding to final database dump
+1242.386 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_wc_category_lookup.table.gz (68/77/fopen): adding to final database dump
+1242.394 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_wc_customer_lookup.table.tmpr0.gz (69/77/fopen): adding to final database dump
+1242.402 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_wc_customer_lookup.table.gz (70/77/fopen): adding to final database dump
+1242.409 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_wc_download_log.table.tmpr0.gz (71/77/fopen): adding to final database dump
+1242.416 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_wc_download_log.table.gz (72/77/fopen): adding to final database dump
+1242.423 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_wc_order_addresses.table.tmpr0.gz (73/77/fopen): adding to final database dump
+1242.433 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_wc_order_addresses.table.gz (74/77/fopen): adding to final database dump
+1242.441 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_wc_order_coupon_lookup.table.tmpr1.gz (75/77/fopen): adding to final database dump
+1242.453 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_wc_order_coupon_lookup.table.gz (76/77/fopen): adding to final database dump
+1242.461 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_wc_order_operational_data.table.tmpr0.gz (77/77/fopen): adding to final database dump
+1242.469 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_wc_order_operational_data.table.gz (78/77/fopen): adding to final database dump
+1242.478 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_wc_order_product_lookup.table.tmpr1.gz (79/77/fopen): adding to final database dump
+1242.486 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_wc_order_product_lookup.table.gz (80/77/fopen): adding to final database dump
+1242.494 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_wc_order_stats.table.tmpr0.gz (81/77/fopen): adding to final database dump
+1242.502 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_wc_order_stats.table.gz (82/77/fopen): adding to final database dump
+1242.510 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_wc_order_tax_lookup.table.tmpr1.gz (83/77/fopen): adding to final database dump
+1242.521 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_wc_order_tax_lookup.table.gz (84/77/fopen): adding to final database dump
+1242.529 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_wc_orders.table.tmpr0.gz (85/77/fopen): adding to final database dump
+1242.538 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_wc_orders.table.gz (86/77/fopen): adding to final database dump
+1242.547 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_wc_orders_meta.table.tmpr0.gz (87/77/fopen): adding to final database dump
+1242.556 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_wc_orders_meta.table.gz (88/77/fopen): adding to final database dump
+1242.564 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_wc_product_attributes_lookup.table.tmpr1.gz (89/77/fopen): adding to final database dump
+1242.572 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_wc_product_attributes_lookup.table.gz (90/77/fopen): adding to final database dump
+1242.582 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_wc_product_download_directories.table.tmpr3.gz (91/77/fopen): adding to final database dump
+1242.591 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_wc_product_download_directories.table.gz (92/77/fopen): adding to final database dump
+1242.598 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_wc_product_meta_lookup.table.tmpr0.gz (93/77/fopen): adding to final database dump
+1242.605 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_wc_product_meta_lookup.table.gz (94/77/fopen): adding to final database dump
+1242.613 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_wc_rate_limits.table.tmpr0.gz (95/77/fopen): adding to final database dump
+1242.621 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_wc_rate_limits.table.gz (96/77/fopen): adding to final database dump
+1242.631 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_wc_reserved_stock.table.tmpr1.gz (97/77/fopen): adding to final database dump
+1242.640 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_wc_reserved_stock.table.gz (98/77/fopen): adding to final database dump
+1242.650 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_wc_tax_rate_classes.table.tmpr3.gz (99/77/fopen): adding to final database dump
+1242.691 (0) The time we have been running (1242.7) is approaching the resumption interval (1272) - increasing resumption interval to 1273
+1242.711 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_wc_tax_rate_classes.table.gz (100/77/fopen): adding to final database dump
+1242.727 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_wc_webhooks.table.tmpr0.gz (101/77/fopen): adding to final database dump
+1242.735 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_wc_webhooks.table.gz (102/77/fopen): adding to final database dump
+1242.742 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_woocommerce_api_keys.table.tmpr0.gz (103/77/fopen): adding to final database dump
+1242.763 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_woocommerce_api_keys.table.gz (104/77/fopen): adding to final database dump
+1242.787 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_woocommerce_attribute_taxonomies.table.tmpr0.gz (105/77/fopen): adding to final database dump
+1242.801 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_woocommerce_attribute_taxonomies.table.gz (106/77/fopen): adding to final database dump
+1242.809 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_woocommerce_downloadable_product_permissions.table.tmpr0.gz (107/77/fopen): adding to final database dump
+1242.818 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_woocommerce_downloadable_product_permissions.table.gz (108/77/fopen): adding to final database dump
+1242.830 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_woocommerce_log.table.tmpr0.gz (109/77/fopen): adding to final database dump
+1242.839 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_woocommerce_log.table.gz (110/77/fopen): adding to final database dump
+1242.851 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_woocommerce_order_itemmeta.table.tmpr0.gz (111/77/fopen): adding to final database dump
+1242.864 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_woocommerce_order_itemmeta.table.gz (112/77/fopen): adding to final database dump
+1242.875 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_woocommerce_order_items.table.tmpr0.gz (113/77/fopen): adding to final database dump
+1242.884 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_woocommerce_order_items.table.gz (114/77/fopen): adding to final database dump
+1242.895 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_woocommerce_payment_tokenmeta.table.tmpr0.gz (115/77/fopen): adding to final database dump
+1242.907 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_woocommerce_payment_tokenmeta.table.gz (116/77/fopen): adding to final database dump
+1242.918 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_woocommerce_payment_tokens.table.tmpr0.gz (117/77/fopen): adding to final database dump
+1242.925 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_woocommerce_payment_tokens.table.gz (118/77/fopen): adding to final database dump
+1242.932 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_woocommerce_sessions.table.tmpr57.gz (119/77/fopen): adding to final database dump
+1242.940 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_woocommerce_sessions.table.gz (120/77/fopen): adding to final database dump
+1242.948 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_woocommerce_shipping_zone_locations.table.tmpr0.gz (121/77/fopen): adding to final database dump
+1242.955 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_woocommerce_shipping_zone_locations.table.gz (122/77/fopen): adding to final database dump
+1242.964 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_woocommerce_shipping_zone_methods.table.tmpr0.gz (123/77/fopen): adding to final database dump
+1242.972 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_woocommerce_shipping_zone_methods.table.gz (124/77/fopen): adding to final database dump
+1242.980 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_woocommerce_shipping_zones.table.tmpr0.gz (125/77/fopen): adding to final database dump
+1242.997 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_woocommerce_shipping_zones.table.gz (126/77/fopen): adding to final database dump
+1243.005 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_woocommerce_tax_rate_locations.table.tmpr0.gz (127/77/fopen): adding to final database dump
+1243.017 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_woocommerce_tax_rate_locations.table.gz (128/77/fopen): adding to final database dump
+1243.026 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_woocommerce_tax_rates.table.tmpr0.gz (129/77/fopen): adding to final database dump
+1243.035 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_woocommerce_tax_rates.table.gz (130/77/fopen): adding to final database dump
+1243.042 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_wpbot_response.table.tmpr2.gz (131/77/fopen): adding to final database dump
+1243.051 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_wpbot_response.table.gz (132/77/fopen): adding to final database dump
+1243.058 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_wpbot_sessions.table.tmpr2.gz (133/77/fopen): adding to final database dump
+1243.067 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_wpbot_sessions.table.gz (134/77/fopen): adding to final database dump
+1243.075 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_wpforms_logs.table.tmpr12.gz (135/77/fopen): adding to final database dump
+1243.085 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_wpforms_logs.table.gz (136/77/fopen): adding to final database dump
+1243.093 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_wpforms_payment_meta.table.tmpr0.gz (137/77/fopen): adding to final database dump
+1243.102 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_wpforms_payment_meta.table.gz (138/77/fopen): adding to final database dump
+1243.110 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_wpforms_payments.table.tmpr0.gz (139/77/fopen): adding to final database dump
+1243.119 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_wpforms_payments.table.gz (140/77/fopen): adding to final database dump
+1243.126 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_wpforms_tasks_meta.table.tmpr8.gz (141/77/fopen): adding to final database dump
+1243.133 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_wpforms_tasks_meta.table.gz (142/77/fopen): adding to final database dump
+1243.140 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_wpwbot_index.table.tmpr1.gz (143/77/fopen): adding to final database dump
+1243.149 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_wpwbot_index.table.gz (144/77/fopen): adding to final database dump
+1243.156 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_yoast_indexable.table.tmpr43.gz (145/77/fopen): adding to final database dump
+1243.166 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_yoast_indexable.table.gz (146/77/fopen): adding to final database dump
+1243.174 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_yoast_indexable_hierarchy.table.tmpr1001.gz (147/77/fopen): adding to final database dump
+1243.182 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_yoast_indexable_hierarchy.table.gz (148/77/fopen): adding to final database dump
+1243.190 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_yoast_migrations.table.tmpr25.gz (149/77/fopen): adding to final database dump
+1243.199 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_yoast_migrations.table.gz (150/77/fopen): adding to final database dump
+1243.207 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_yoast_primary_term.table.tmpr0.gz (151/77/fopen): adding to final database dump
+1243.224 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_yoast_primary_term.table.gz (152/77/fopen): adding to final database dump
+1243.235 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_yoast_seo_links.table.tmpr183.gz (153/77/fopen): adding to final database dump
+1243.245 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db-table-wp_yoast_seo_links.table.gz (154/77/fopen): adding to final database dump
+1243.287 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db.gz: finished writing out complete database file (1234.6 KB)
+1243.403 (0) Total database tables backed up: 77 (backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db.gz, size: 1264396, sha1: b2330472c951e4f420971314489527f26af803bf, sha256: 616a344f19fa2511f26204d7f27167ec381a6cf880c1c9b8ed3be8152c2684ab)
+1243.444 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins.zip: plugins: This file has already been successfully processed
+1243.454 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-plugins2.zip: plugins: This file has already been successfully processed
+1243.463 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-themes.zip: themes: This file has already been successfully processed
+1243.471 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-uploads.zip: uploads: This file has already been successfully processed
+1243.481 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-mu-plugins.zip: mu-plugins: This file has already been successfully processed
+1243.490 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-others.zip: others: This file has already been successfully processed
+1243.505 (0) backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db.gz: db: This file has not yet been successfully uploaded: will queue
+1243.515 (0) Saving backup history. Total backup size: 1.2 GB
+1243.535 (0) Requesting upload of the files that have not yet been successfully uploaded (1)
+1243.561 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+1243.570 (0) No remote despatch: user chose no remote backup service
+1243.579 (0) Recording as successfully uploaded: backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-db.gz
+1243.609 (0) Retain: beginning examination of existing backup sets; user setting: retain_files=2, retain_db=2
+1243.618 (0) Number of backup sets in history: 3; groups (db): 1
+1243.630 (0) Examining (for databases) backup set with group_id=0, nonce=49d8cc12dc8a, datestamp=1762630782 (Nov 08 2025 19:39:42)
+1243.640 (0) This backup set is the backup set just made, so will not be deleted.
+1243.641 (0) Examining (for databases) backup set with group_id=0, nonce=e6f2a30cbfea, datestamp=1755793762 (Aug 21 2025 16:29:22)
+1243.641 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+1243.648 (0) Examining (for databases) backup set with group_id=0, nonce=160ab14347db, datestamp=1745949095 (Apr 29 2025 17:51:35)
+1243.648 (0) This backup set (1745949095) was an 'Always Keep' backup, so it will not be pruned. Skipping.
+1243.648 (0) Number of backup sets in history: 3; groups (files): 1
+1243.656 (0) Examining (for files) backup set with nonce=49d8cc12dc8a, datestamp=1762630782 (Nov 08 2025 19:39:42)
+1243.656 (0) This backup set is the backup set just made, so will not be deleted.
+1243.666 (0) This backup set is the backup set just made, so will not be deleted.
+1243.666 (0) This backup set is the backup set just made, so will not be deleted.
+1243.666 (0) This backup set is the backup set just made, so will not be deleted.
+1243.666 (0) This backup set is the backup set just made, so will not be deleted.
+1243.667 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+1243.675 (0) Examining (for files) backup set with nonce=e6f2a30cbfea, datestamp=1755793762 (Aug 21 2025 16:29:22)
+1243.675 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+1243.676 (0) Examining (for files) backup set with nonce=160ab14347db, datestamp=1745949095 (Apr 29 2025 17:51:35)
+1243.676 (0) This backup set (1745949095) was an 'Always Keep' backup, so it will not be pruned. Skipping.
+1243.676 (0) This backup set (1745949095) was an 'Always Keep' backup, so it will not be pruned. Skipping.
+1243.676 (0) This backup set (1745949095) was an 'Always Keep' backup, so it will not be pruned. Skipping.
+1243.676 (0) This backup set (1745949095) was an 'Always Keep' backup, so it will not be pruned. Skipping.
+1243.676 (0) This backup set (1745949095) was an 'Always Keep' backup, so it will not be pruned. Skipping.
+1243.676 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+1243.676 (0) Retain: saving new backup history (sets now: 3) and finishing retain operation
+1243.695 (0) Resume backup (49d8cc12dc8a, 0): finish run
+1243.719 (0) Decremented the semaphore (fd) by 1
+1243.732 (0) Semaphore (fd) unlocked
+1243.740 (0) There were no errors in the uploads, so the 'resume' event (1) is being unscheduled
+1243.794 (0) No email will/can be sent - the user has not configured an email address.
+1243.807 (0) The backup succeeded (with warnings) and is now complete

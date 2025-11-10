@@ -1,0 +1,263 @@
+# Copyright (C) 2025 grovetech
+# This file is distributed under the same license as the grovetech package.
+msgid ""
+msgstr ""
+"Project-Id-Version: grovetech\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2025-02-07 15:04+0000\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-KeywordsList: __;_e;_ex:1,2c;_n:1,2;_n_noop:1,2;_nx:1,2,4c;_nx_noop:1,2,3c;_x:1,2c;esc_attr__;esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: *.js\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: ../functions.php:32
+msgid "GroveTech"
+msgstr ""
+
+#: ../patterns/404.php:14
+msgid "404: Page Not Disco-vered"
+msgstr ""
+
+#: ../patterns/404.php:18
+msgid "Looks like the dance floor is empty here! This page has done a disappearing act. Head back to the main stage by clicking the navigation links, and let's keep the party going!"
+msgstr ""
+
+#: ../patterns/404.php:25
+msgid "Go to home page"
+msgstr ""
+
+#: ../patterns/archive-product.php:55
+msgid "No products were found matching your selection."
+msgstr ""
+
+#: ../patterns/archive.php:45, ../patterns/blog-left.php:52, ../patterns/blog-right.php:48, ../patterns/post.php:46, ../patterns/search.php:46
+msgid "No posts found"
+msgstr ""
+
+#: ../patterns/banner.php:14
+msgid "Welcome to digital startup agency"
+msgstr ""
+
+#: ../patterns/banner.php:18
+msgid "Best Digital Technology Agency"
+msgstr ""
+
+#: ../patterns/banner.php:24
+msgid "Read More"
+msgstr ""
+
+#: ../patterns/blog-left.php:10
+msgid "News Left Sidebar"
+msgstr ""
+
+#: ../patterns/blog-right.php:10
+msgid "News Right Sidebar"
+msgstr ""
+
+#: ../patterns/cart.php:18
+msgid "You may be interested in…"
+msgstr ""
+
+#: ../patterns/cart.php:76
+msgid "Your cart is currently empty!"
+msgstr ""
+
+#: ../patterns/cart.php:84
+msgid "New in store"
+msgstr ""
+
+#: ../patterns/clients.php:14
+msgid "Trusted by"
+msgstr ""
+
+#: ../patterns/clients.php:14
+msgid "Top Companies"
+msgstr ""
+
+#: ../patterns/cta.php:15
+msgid "Let’s Build Something Amazing Together"
+msgstr ""
+
+#: ../patterns/cta.php:19
+msgid "Consectetur dolor vehicula primis suspendisse leo nec interdum turpis sapien posuere porttitor vulputate fusce mauris rhoncus si cursus placerat velit fames"
+msgstr ""
+
+#: ../patterns/cta.php:24
+msgid "get started"
+msgstr ""
+
+#: ../patterns/faq.php:13
+msgid "Help"
+msgstr ""
+
+#: ../patterns/faq.php:13
+msgid "Guidance"
+msgstr ""
+
+#: ../patterns/faq.php:17
+msgid "Answers to Common Questions"
+msgstr ""
+
+#: ../patterns/faq.php:22
+msgid "Venenatis himenaeos facilisis lobortis cursus fermentum eget sapien"
+msgstr ""
+
+#: ../patterns/faq.php:23, ../patterns/faq.php:29, ../patterns/faq.php:35, ../patterns/faq.php:41, ../patterns/faq.php:47
+msgid "Ridiculus neque gravida nisl interdum vitae facilisis hac augue mi. Parturient etiam nam suspendisse hac natoque malesuada tempus himenaeos porttitor."
+msgstr ""
+
+#: ../patterns/faq.php:28
+msgid "Quisque tristique per inceptos magnis nisi taciti pretium"
+msgstr ""
+
+#: ../patterns/faq.php:34
+msgid "Laculis nibh felis tellus orci penatibus maecenas eleifend"
+msgstr ""
+
+#: ../patterns/faq.php:40
+msgid "Suscipit lacinia lectus primis congue pulvinar dis enim"
+msgstr ""
+
+#: ../patterns/faq.php:46
+msgid "Eleifend parturient facilisi primis turpis lacinia quisque ullamcorper"
+msgstr ""
+
+#: ../patterns/footer.php:17
+msgid "Litora donec vitae himenaeos consectetur leo nec dapibus morbi sollicitudin neque vulputate condimentum eros est egestas senectus nunc pellentesque"
+msgstr ""
+
+#: ../patterns/footer.php:23
+msgid "Office Address"
+msgstr ""
+
+#: ../patterns/footer.php:28, ../patterns/footer.php:52
+msgid "455 West Orchard Street, Kings Mountain"
+msgstr ""
+
+#: ../patterns/footer.php:32, ../patterns/footer.php:48
+msgid "+088 (256) 645-52-288"
+msgstr ""
+
+#: ../patterns/footer.php:39
+msgid "Contact Us"
+msgstr ""
+
+#: ../patterns/footer.php:44
+msgid "example@example.com"
+msgstr ""
+
+#: ../patterns/footer.php:59
+msgid "Follow Us"
+msgstr ""
+
+#: ../patterns/footer.php:78
+msgid "Developed By"
+msgstr ""
+
+#: ../patterns/footer.php:78
+msgid "Themegrove.com"
+msgstr ""
+
+#: ../patterns/post.php:10
+msgid "News"
+msgstr ""
+
+#: ../patterns/services.php:15
+msgid "Our Services"
+msgstr ""
+
+#: ../patterns/services.php:19
+msgid "Growth Based Services"
+msgstr ""
+
+#: ../patterns/services.php:23
+msgid "Lobortis nostra purus pretium tristique porta vivamus dis dapibus. Ridiculus lectus molestie rutrum aliquam primis dictum. Quis ante erat enim duis hendrerit interdum aenean. Magna aliquam curae lacinia sociosqu placerat curabitur nec habitasse pede."
+msgstr ""
+
+#: ../patterns/services.php:28
+msgid "Learn More"
+msgstr ""
+
+#: ../patterns/services.php:42
+msgid "Branding and UI/UX"
+msgstr ""
+
+#: ../patterns/services.php:46, ../patterns/services.php:60, ../patterns/services.php:76, ../patterns/services.php:90
+msgid "Cubilia eget integer cursus aliquet lacinia. Pede pharetra phasellus elit"
+msgstr ""
+
+#: ../patterns/services.php:56
+msgid "Web Development"
+msgstr ""
+
+#: ../patterns/services.php:72
+msgid "Mobile Development"
+msgstr ""
+
+#: ../patterns/services.php:86
+msgid "Digital Marketing"
+msgstr ""
+
+#: ../patterns/sidebar.php:15
+msgid "Latest Posts"
+msgstr ""
+
+#: ../patterns/sidebar.php:23
+msgid "Categories"
+msgstr ""
+
+#: ../patterns/sidebar.php:31
+msgid "Tags"
+msgstr ""
+
+#: ../patterns/single-product.php:60
+msgid "Related Products"
+msgstr ""
+
+#: ../patterns/team.php:13
+msgid "Meet Our Team"
+msgstr ""
+
+#: ../patterns/team.php:17
+msgid "Experts Driving Your Success"
+msgstr ""
+
+#: ../patterns/team.php:28
+msgid "Sarah Doe"
+msgstr ""
+
+#: ../patterns/team.php:32, ../patterns/team.php:46, ../patterns/team.php:60
+msgid "Manager"
+msgstr ""
+
+#: ../patterns/team.php:42
+msgid "Andrew Harrison"
+msgstr ""
+
+#: ../patterns/team.php:56
+msgid "Michael Harris"
+msgstr ""
+
+#: ../patterns/testimonials.php:13
+msgid "Testimonial"
+msgstr ""
+
+#: ../patterns/testimonials.php:17
+msgid "What Our Clients Say"
+msgstr ""
+
+#: ../patterns/testimonials.php:24, ../patterns/testimonials.php:48, ../patterns/testimonials.php:72
+msgid "“Rhoncus eget quisque tempus lectus mi maecenas vitae sodales”"
+msgstr ""
+
+#: ../patterns/testimonials.php:34, ../patterns/testimonials.php:58, ../patterns/testimonials.php:82
+msgid "Micheal Wong"
+msgstr ""
+
+#: ../patterns/testimonials.php:38, ../patterns/testimonials.php:62, ../patterns/testimonials.php:86
+msgid "★★★★★"
+msgstr ""

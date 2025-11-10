@@ -1,0 +1,38 @@
+2025-11-10T15:11:39+00:00 INFO GET /brands 200
+Array
+(
+    [bluehost] => Array
+        (
+            [name] => Bluehost
+        )
+
+    [hostgator] => Array
+        (
+            [name] => Hostgator
+        )
+
+)
+
+
+2025-11-10T15:12:31+00:00 INFO GET /live/bluehost/public-key 200
+pk_live_51L0sm9BlY5Q27Hyk6yigAeQGlAGY6FYBCEtjYh8wTjSDxgPfIMghDSJSslNyZXCun31M5VK9MYYDw6Z2292g1M1a006wAWxCpA
+
+2025-11-10T19:31:43+00:00 INFO GET /brands 200
+Array
+(
+    [bluehost] => Array
+        (
+            [name] => Bluehost
+        )
+
+    [hostgator] => Array
+        (
+            [name] => Hostgator
+        )
+
+)
+
+
+2025-11-10T19:32:20+00:00 INFO GET /live/bluehost/public-key 200
+pk_live_51L0sm9BlY5Q27Hyk6yigAeQGlAGY6FYBCEtjYh8wTjSDxgPfIMghDSJSslNyZXCun31M5VK9MYYDw6Z2292g1M1a006wAWxCpA
+

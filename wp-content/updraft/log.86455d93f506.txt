@@ -1,0 +1,290 @@
+0000.001 (0) Opened log file at time: Mon, 10 Nov 2025 21:17:49 +0000 on http://localhost:10004
+0000.009 (0) UpdraftPlus WordPress backup plugin (https://updraftplus.com): 1.25.7 WP: 6.8.3 PHP: 8.2.27 (cgi-fcgi, Windows NT TOBYLING-COMPUT 10.0 build 19045 (Windows 10) AMD64) MySQL: 8.0.35 (max packet size=1073741824) WPLANG: en_US Server: nginx/1.26.1 safe_mode: 0 max_execution_time: 900 memory_limit: 512M (used: 15.1M | 16M) multisite: N openssl: OpenSSL 3.0.15 3 Sep 2024 mcrypt: N LANG:  WP Proxy: disabled ZipArchive::addFile: Y
+0000.017 (0) Free space on disk containing Updraft's temporary directory: 20884.5 MB
+0000.104 (0) Tasks: Backup files: 1 (schedule: unset) Backup DB: 1 (schedule: unset)
+0000.149 (0) Requesting semaphore lock (fd) (apparently not via scheduler)
+0000.176 (0) Set semaphore last lock (fd) time to 2025-11-10 21:17:49
+0000.183 (0) Semaphore lock (fd) complete
+0000.208 (0) Backup run: resumption=0, nonce=86455d93f506, file_nonce=86455d93f506 begun at=1762809469 (0s ago), job type=backup
+0000.222 (0) Scheduling a resumption (1) after 300 seconds (1762809769) in case this run gets aborted
+0000.285 (0) Checking if we have a zip executable available
+0000.303 (0) Creation of backups of directories: beginning
+0000.333 (0) Beginning creation of dump of plugins (split every: 400 MB)
+0014.773 (0) Total entities for the zip file: 3126 directories, 12310 files (0 skipped as non-modified), 151.9 MB
+0014.801 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 2.0 seconds have passed since the last write (0 MB, 1 (1) files added so far); re-opening (prior size: 0 KB)
+0015.082 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 100 files added (on-disk size: 628.4 KB)
+0015.193 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 200 files added (on-disk size: 628.4 KB)
+0015.311 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 300 files added (on-disk size: 628.4 KB)
+0015.421 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 400 files added (on-disk size: 628.4 KB)
+0015.556 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 500 files added (on-disk size: 628.4 KB)
+0015.657 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 600 files added (on-disk size: 628.4 KB)
+0015.771 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 700 files added (on-disk size: 628.4 KB)
+0015.904 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 800 files added (on-disk size: 628.4 KB)
+0016.050 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 900 files added (on-disk size: 628.4 KB)
+0016.175 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 1000 files added (on-disk size: 628.4 KB)
+0016.184 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (19.4 MB, 12310 files batched, 1001 (1002) added so far); re-opening (prior size: 628.4 KB)
+0020.706 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 1100 files added (on-disk size: 6063.6 KB)
+0020.819 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 1200 files added (on-disk size: 6063.6 KB)
+0020.926 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 1300 files added (on-disk size: 6063.6 KB)
+0021.044 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 1400 files added (on-disk size: 6063.6 KB)
+0021.148 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 1500 files added (on-disk size: 6063.6 KB)
+0021.251 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 1600 files added (on-disk size: 6063.6 KB)
+0021.358 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 1700 files added (on-disk size: 6063.6 KB)
+0021.459 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 1800 files added (on-disk size: 6063.6 KB)
+0021.563 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 1900 files added (on-disk size: 6063.6 KB)
+0021.709 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 2000 files added (on-disk size: 6063.6 KB)
+0021.730 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (18.1 MB, 12310 files batched, 1001 (2003) added so far); re-opening (prior size: 6063.6 KB)
+0023.354 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 2100 files added (on-disk size: 8260.8 KB)
+0023.458 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 2200 files added (on-disk size: 8260.8 KB)
+0023.569 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 2300 files added (on-disk size: 8260.8 KB)
+0023.679 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 2400 files added (on-disk size: 8260.8 KB)
+0023.788 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 2500 files added (on-disk size: 8260.8 KB)
+0023.899 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 2600 files added (on-disk size: 8260.8 KB)
+0024.003 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 2700 files added (on-disk size: 8260.8 KB)
+0024.113 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 2800 files added (on-disk size: 8260.8 KB)
+0024.238 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 2900 files added (on-disk size: 8260.8 KB)
+0024.381 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 3000 files added (on-disk size: 8260.8 KB)
+0024.395 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (17.3 MB, 12310 files batched, 1001 (3004) added so far); re-opening (prior size: 8260.8 KB)
+0040.496 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 3100 files added (on-disk size: 10420.6 KB)
+0040.607 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 3200 files added (on-disk size: 10420.6 KB)
+0040.719 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 3300 files added (on-disk size: 10420.6 KB)
+0040.830 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 3400 files added (on-disk size: 10420.6 KB)
+0040.956 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 3500 files added (on-disk size: 10420.6 KB)
+0041.079 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 3600 files added (on-disk size: 10420.6 KB)
+0041.187 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 3700 files added (on-disk size: 10420.6 KB)
+0041.302 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 3800 files added (on-disk size: 10420.6 KB)
+0041.419 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 3900 files added (on-disk size: 10420.6 KB)
+0041.599 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 4000 files added (on-disk size: 10420.6 KB)
+0041.614 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (4.1 MB, 12310 files batched, 1001 (4005) added so far); re-opening (prior size: 10420.6 KB)
+0070.584 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 4100 files added (on-disk size: 11576.3 KB)
+0070.692 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 4200 files added (on-disk size: 11576.3 KB)
+0070.793 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 4300 files added (on-disk size: 11576.3 KB)
+0070.896 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 4400 files added (on-disk size: 11576.3 KB)
+0071.005 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 4500 files added (on-disk size: 11576.3 KB)
+0071.115 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 4600 files added (on-disk size: 11576.3 KB)
+0071.218 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 4700 files added (on-disk size: 11576.3 KB)
+0071.319 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 4800 files added (on-disk size: 11576.3 KB)
+0071.420 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 4900 files added (on-disk size: 11576.3 KB)
+0071.519 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 5000 files added (on-disk size: 11576.3 KB)
+0071.534 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (20.4 MB, 12310 files batched, 1001 (5006) added so far); re-opening (prior size: 11576.3 KB)
+0101.360 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 5100 files added (on-disk size: 20232.2 KB)
+0101.469 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 5200 files added (on-disk size: 20232.2 KB)
+0101.574 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 5300 files added (on-disk size: 20232.2 KB)
+0101.676 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 5400 files added (on-disk size: 20232.2 KB)
+0101.783 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 5500 files added (on-disk size: 20232.2 KB)
+0101.883 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 5600 files added (on-disk size: 20232.2 KB)
+0102.001 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 5700 files added (on-disk size: 20232.2 KB)
+0102.100 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 5800 files added (on-disk size: 20232.2 KB)
+0102.201 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 5900 files added (on-disk size: 20232.2 KB)
+0102.301 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 6000 files added (on-disk size: 20232.2 KB)
+0102.316 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (22.7 MB, 12310 files batched, 1001 (6007) added so far); re-opening (prior size: 20232.2 KB)
+0126.922 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 6100 files added (on-disk size: 26952.8 KB)
+0127.098 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 6200 files added (on-disk size: 26952.8 KB)
+0127.678 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 6300 files added (on-disk size: 26952.8 KB)
+0127.926 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 6400 files added (on-disk size: 26952.8 KB)
+0128.229 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 6500 files added (on-disk size: 26952.8 KB)
+0128.633 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 6600 files added (on-disk size: 26952.8 KB)
+0128.818 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 6700 files added (on-disk size: 26952.8 KB)
+0128.928 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 6800 files added (on-disk size: 26952.8 KB)
+0129.050 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 6900 files added (on-disk size: 26952.8 KB)
+0129.308 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 7000 files added (on-disk size: 26952.8 KB)
+0129.327 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (13.2 MB, 12310 files batched, 1001 (7008) added so far); re-opening (prior size: 26952.8 KB)
+0160.880 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 7100 files added (on-disk size: 31460.8 KB)
+0160.993 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 7200 files added (on-disk size: 31460.8 KB)
+0161.094 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 7300 files added (on-disk size: 31460.8 KB)
+0161.191 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 7400 files added (on-disk size: 31460.8 KB)
+0161.294 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 7500 files added (on-disk size: 31460.8 KB)
+0161.392 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 7600 files added (on-disk size: 31460.8 KB)
+0161.493 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 7700 files added (on-disk size: 31460.8 KB)
+0161.595 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 7800 files added (on-disk size: 31460.8 KB)
+0161.697 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 7900 files added (on-disk size: 31460.8 KB)
+0161.799 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 8000 files added (on-disk size: 31460.8 KB)
+0161.817 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (9.2 MB, 12310 files batched, 1001 (8009) added so far); re-opening (prior size: 31460.8 KB)
+0185.880 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 8100 files added (on-disk size: 33860.2 KB)
+0185.981 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 8200 files added (on-disk size: 33860.2 KB)
+0186.079 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 8300 files added (on-disk size: 33860.2 KB)
+0186.194 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 8400 files added (on-disk size: 33860.2 KB)
+0186.294 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 8500 files added (on-disk size: 33860.2 KB)
+0186.393 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 8600 files added (on-disk size: 33860.2 KB)
+0186.494 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 8700 files added (on-disk size: 33860.2 KB)
+0186.601 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 8800 files added (on-disk size: 33860.2 KB)
+0186.706 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 8900 files added (on-disk size: 33860.2 KB)
+0186.809 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 9000 files added (on-disk size: 33860.2 KB)
+0186.827 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (14.2 MB, 12310 files batched, 1001 (9010) added so far); re-opening (prior size: 33860.2 KB)
+0210.449 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 9100 files added (on-disk size: 41098.9 KB)
+0210.562 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 9200 files added (on-disk size: 41098.9 KB)
+0210.668 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 9300 files added (on-disk size: 41098.9 KB)
+0210.793 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 9400 files added (on-disk size: 41098.9 KB)
+0210.915 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 9500 files added (on-disk size: 41098.9 KB)
+0211.035 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 9600 files added (on-disk size: 41098.9 KB)
+0211.142 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 9700 files added (on-disk size: 41098.9 KB)
+0211.248 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 9800 files added (on-disk size: 41098.9 KB)
+0211.358 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 9900 files added (on-disk size: 41098.9 KB)
+0211.483 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 10000 files added (on-disk size: 41098.9 KB)
+0211.502 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (5.9 MB, 12310 files batched, 1001 (10011) added so far); re-opening (prior size: 41098.9 KB)
+0239.959 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 10100 files added (on-disk size: 42780.8 KB)
+0240.078 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 10200 files added (on-disk size: 42780.8 KB)
+0240.179 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 10300 files added (on-disk size: 42780.8 KB)
+0240.281 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 10400 files added (on-disk size: 42780.8 KB)
+0240.380 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 10500 files added (on-disk size: 42780.8 KB)
+0240.483 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 10600 files added (on-disk size: 42780.8 KB)
+0240.584 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 10700 files added (on-disk size: 42780.8 KB)
+0240.684 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 10800 files added (on-disk size: 42780.8 KB)
+0240.785 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 10900 files added (on-disk size: 42780.8 KB)
+0240.897 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 11000 files added (on-disk size: 42780.8 KB)
+0240.921 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (2.4 MB, 12310 files batched, 1001 (11012) added so far); re-opening (prior size: 42780.8 KB)
+0273.702 (0) The time we have been running (273.7) is approaching the resumption interval (300) - increasing resumption interval to 304
+0273.722 (0) The scheduled resumption is within 45 seconds - will reschedule
+0273.741 (0) Rescheduling resumption 1: moving to 349 seconds from now (1762810092)
+0273.834 (0) To decrease the likelihood of overlaps, increasing resumption interval to: 304 + 45 = 349
+0274.126 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 11100 files added (on-disk size: 43652.2 KB)
+0274.260 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 11200 files added (on-disk size: 43652.2 KB)
+0274.378 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 11300 files added (on-disk size: 43652.2 KB)
+0274.494 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 11400 files added (on-disk size: 43652.2 KB)
+0274.604 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 11500 files added (on-disk size: 43652.2 KB)
+0274.708 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 11600 files added (on-disk size: 43652.2 KB)
+0274.813 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 11700 files added (on-disk size: 43652.2 KB)
+0274.931 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 11800 files added (on-disk size: 43652.2 KB)
+0275.033 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 11900 files added (on-disk size: 43652.2 KB)
+0275.135 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 12000 files added (on-disk size: 43652.2 KB)
+0275.155 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (4.1 MB, 12310 files batched, 1001 (12013) added so far); re-opening (prior size: 43652.2 KB)
+0299.371 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 12100 files added (on-disk size: 45009.6 KB)
+0299.503 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 12200 files added (on-disk size: 45009.6 KB)
+0299.624 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.tmp: 12300 files added (on-disk size: 45009.6 KB)
+0302.515 (0) Creating zip file manifest (backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.list-temp.tmp)
+0302.590 (0) Successfully created zip file manifest (size: 1216018)
+0303.106 (0) Created plugins zip (0) - 45343.4 KB in 302.7 s (149.8 KB/s) (sha1: 20466ac38df28e98581714dad1af943be8fd2ea8, sha256: 13519f6653c256bd96e84f1340b6f2f4a980ea9cea88d4b53a0515a1ea1fb1c4)
+0303.115 (0) Deleting old temporary file: log.1e50ad592f80-browser.txt
+0303.123 (0) Deleting old temporary file: log.56efa5687204-browser.txt
+0303.123 (0) Deleting old temporary file: log.e504a6bb516e-browser.txt
+0303.153 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0303.161 (0) No remote despatch: user chose no remote backup service
+0303.168 (0) Recording as successfully uploaded: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip
+0303.182 (0) Deleting zip manifest (backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-plugins.zip.list.tmp)
+0303.203 (0) Retain: beginning examination of existing backup sets; user setting: retain_files=2, retain_db=2
+0303.211 (0) Number of backup sets in history: 0; groups (db): 1
+0303.221 (0) Number of backup sets in history: 0; groups (files): 1
+0303.228 (0) Retain: saving new backup history (sets now: 0) and finishing retain operation
+0303.312 (0) Beginning creation of dump of themes (split every: 400 MB)
+0304.385 (0) Total entities for the zip file: 125 directories, 954 files (0 skipped as non-modified), 33.3 MB
+0304.553 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-themes.zip.tmp: 100 files added (on-disk size: 0 KB)
+0304.707 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-themes.zip.tmp: 200 files added (on-disk size: 0 KB)
+0304.848 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-themes.zip.tmp: 300 files added (on-disk size: 0 KB)
+0304.993 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-themes.zip.tmp: 400 files added (on-disk size: 0 KB)
+0305.138 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-themes.zip.tmp: 500 files added (on-disk size: 0 KB)
+0305.291 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-themes.zip.tmp: 600 files added (on-disk size: 0 KB)
+0305.376 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 25 MB added on this batch (25.3 MB, 954 files batched, 657 (657) added so far); re-opening (prior size: 0 KB)
+0311.226 (0) A useful amount of data was added after this amount of zip processing: 8.7 s (normalised: 8.6 s, rate: 2980.9 KB/s)
+0311.242 (0) Performance is good - will increase the amount of data we attempt to batch (time=8.68452501297, normalised_time=8.5880678127302, max_time=311.23208999634, data points known=1, old_max_bytes=26214400, new_max_bytes=209715200)
+0311.333 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-themes.zip.tmp: 700 files added (on-disk size: 20168.2 KB)
+0311.548 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-themes.zip.tmp: 800 files added (on-disk size: 20168.2 KB)
+0311.745 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-themes.zip.tmp: 900 files added (on-disk size: 20168.2 KB)
+0312.639 (0) Creating zip file manifest (backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-themes.zip.list-temp.tmp)
+0312.656 (0) Successfully created zip file manifest (size: 65651)
+0313.053 (0) Created themes zip (0) - 27940.3 KB in 9.7 s (2875.3 KB/s) (sha1: 0eebd168e090a9bf585c305daf2d8ff3d0e35bd7, sha256: 36ad2c1947d86ef06ec6cb8333da392ab7fb781c8fd3df2d7963372075775971)
+0313.089 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0313.096 (0) No remote despatch: user chose no remote backup service
+0313.106 (0) Recording as successfully uploaded: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-themes.zip
+0313.127 (0) Deleting zip manifest (backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-themes.zip.list.tmp)
+0313.146 (0) Retain: beginning examination of existing backup sets; user setting: retain_files=2, retain_db=2
+0313.156 (0) Number of backup sets in history: 0; groups (db): 1
+0313.165 (0) Number of backup sets in history: 0; groups (files): 1
+0313.172 (0) Retain: saving new backup history (sets now: 0) and finishing retain operation
+0313.213 (0) Exclusion option setting (uploads): backup*,*backups,backwpup*,wp-clone,snapshots,wp-staging
+0313.223 (0) Looking for candidates to backup in: C:\Users\Tobyling\Local Sites\doublegracewebcom\app\public/wp-content/uploads
+0313.231 (0) finding files: 2025: adding to list (1)
+0313.240 (0) finding files: rank-math: adding to list (2)
+0313.247 (0) finding files: simply-static: adding to list (3)
+0313.256 (0) finding files: wc-logs: adding to list (4)
+0313.267 (0) finding files: woocommerce-placeholder-1024x1024.png: adding to list (5)
+0313.275 (0) finding files: woocommerce-placeholder-150x150.png: adding to list (6)
+0313.284 (0) finding files: woocommerce-placeholder-300x300.png: adding to list (7)
+0313.296 (0) finding files: woocommerce-placeholder-768x768.png: adding to list (8)
+0313.305 (0) finding files: woocommerce-placeholder.png: adding to list (9)
+0313.315 (0) finding files: woocommerce_uploads: adding to list (10)
+0313.324 (0) finding files: wpforms: adding to list (11)
+0313.330 (0) Beginning creation of dump of uploads (split every: 400 MB)
+0314.638 (0) Total entities for the zip file: 15 directories, 1213 files (0 skipped as non-modified), 82 MB
+0314.827 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-uploads.zip.tmp: 100 files added (on-disk size: 0 KB)
+0314.981 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-uploads.zip.tmp: 200 files added (on-disk size: 0 KB)
+0315.131 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-uploads.zip.tmp: 300 files added (on-disk size: 0 KB)
+0315.267 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-uploads.zip.tmp: 400 files added (on-disk size: 0 KB)
+0315.469 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-uploads.zip.tmp: 500 files added (on-disk size: 0 KB)
+0315.492 (0) Zip: setCompressionName failed on: uploads/2025/03/eyJidWNrZXQiOiJjbXMtaW1nbGliLXByZCIsImtleSI6IlJNSVAvMjAyMDA1MTUvcmhtcDF6NDJzYS1NVFV6T1RNd09URTRNRFkzTlY5Q1FWUmxZMmh1YjJ4dloza3RNVjgwT0RZMU5qUT0uanBlZyIsInJlZ2lvbiI6ImFwLXNvdXRoZWFzdC0xIiwiZm9ybWF0IjoianBlZyIsInF1Y.jpg
+0315.543 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 2.0 seconds have passed since the last write (45.9 MB, 532 (532) files added so far); re-opening (prior size: 0 KB)
+0323.389 (0) The time we have been running (323.4) is approaching the resumption interval (349) - increasing resumption interval to 354
+0323.544 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-uploads.zip.tmp: 600 files added (on-disk size: 46889 KB)
+0323.684 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-uploads.zip.tmp: 700 files added (on-disk size: 46889 KB)
+0323.829 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-uploads.zip.tmp: 800 files added (on-disk size: 46889 KB)
+0323.975 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-uploads.zip.tmp: 900 files added (on-disk size: 46889 KB)
+0324.333 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-uploads.zip.tmp: 1000 files added (on-disk size: 46889 KB)
+0324.488 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-uploads.zip.tmp: 1100 files added (on-disk size: 46889 KB)
+0324.824 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-uploads.zip.tmp: 1200 files added (on-disk size: 46889 KB)
+0334.129 (0) The time we have been running (334.1) is approaching the resumption interval (354) - increasing resumption interval to 365
+0334.159 (0) Creating zip file manifest (backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-uploads.zip.list-temp.tmp)
+0334.180 (0) Successfully created zip file manifest (size: 70472)
+0335.329 (0) Created uploads zip (0) - 82201.5 KB in 22 s (3740.6 KB/s) (sha1: d34c63c0db23b01f70c62f535e3a4ef29ed5fb4b, sha256: d7c268901eda8ff07755439da1ed59e2700eac07383c0d6a5a11d2f9c4988433)
+0335.369 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0335.379 (0) No remote despatch: user chose no remote backup service
+0335.390 (0) Recording as successfully uploaded: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-uploads.zip
+0335.410 (0) Deleting zip manifest (backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-uploads.zip.list.tmp)
+0335.431 (0) Retain: beginning examination of existing backup sets; user setting: retain_files=2, retain_db=2
+0335.442 (0) Number of backup sets in history: 0; groups (db): 1
+0335.452 (0) Number of backup sets in history: 0; groups (files): 1
+0335.467 (0) Retain: saving new backup history (sets now: 0) and finishing retain operation
+0335.512 (0) Beginning creation of dump of mu-plugins (split every: 400 MB)
+0335.548 (0) Total entities for the zip file: 1 directories, 1 files (0 skipped as non-modified), 0 MB
+0335.596 (0) The time we have been running (335.6) is approaching the resumption interval (365) - increasing resumption interval to 366
+0335.618 (0) Creating zip file manifest (backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-mu-plugins.zip.list-temp.tmp)
+0335.629 (0) Successfully created zip file manifest (size: 55)
+0335.668 (0) Created mu-plugins zip (0) - 1.2 KB in 0.1 s (8.8 KB/s) (sha1: cee1a302deccac100155cf16387ac0829d92eff9, sha256: a7d3a8673eb788d310be1f5e639ad7ed985c62474746509744ff8404d33a259f)
+0335.707 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0335.716 (0) No remote despatch: user chose no remote backup service
+0335.724 (0) Recording as successfully uploaded: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-mu-plugins.zip
+0335.744 (0) Deleting zip manifest (backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-mu-plugins.zip.list.tmp)
+0335.765 (0) Retain: beginning examination of existing backup sets; user setting: retain_files=2, retain_db=2
+0335.776 (0) Number of backup sets in history: 0; groups (db): 1
+0335.786 (0) Number of backup sets in history: 0; groups (files): 1
+0335.795 (0) Retain: saving new backup history (sets now: 0) and finishing retain operation
+0335.849 (0) Beginning backup of other directories found in the content directory (index: 0)
+0335.860 (0) Exclusion option setting (others): upgrade,cache,updraft,backup*,*backups,mysql.sql,debug.log
+0335.870 (0) Looking for candidates to backup in: C:\Users\Tobyling\Local Sites\doublegracewebcom\app\public/wp-content
+0335.879 (0) finding files: ai1wm-backups: skipping: excluded by options (glob)
+0335.889 (0) finding files: debug.log: skipping: excluded by options
+0335.897 (0) finding files: index.php: adding to list (1)
+0335.904 (0) finding files: jetpack-waf: adding to list (2)
+0335.912 (0) finding files: languages: adding to list (3)
+0335.920 (0) finding files: mu-plugins: skipping: this is the mu-plugins directory
+0335.930 (0) finding files: plugins: skipping: this is the plugins directory
+0335.940 (0) finding files: themes: skipping: this is the themes directory
+0335.951 (0) finding files: updraft: skipping: this is the updraft directory
+0335.961 (0) finding files: upgrade: skipping: excluded by options
+0335.971 (0) finding files: upgrade-temp-backup: adding to list (4)
+0335.983 (0) finding files: uploads: skipping: this is the uploads directory
+0335.993 (0) finding files: wpbot-dfv2-client: adding to list (5)
+0347.814 (0) Total entities for the zip file: 478 directories, 10377 files (0 skipped as non-modified), 35.8 MB
+0347.844 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 2.0 seconds have passed since the last write (0 MB, 1 (1) files added so far); re-opening (prior size: 0 KB)
+0347.914 (0) The time we have been running (347.9) is approaching the resumption interval (366) - increasing resumption interval to 378
+0348.069 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-others.zip.tmp: 100 files added (on-disk size: 104.9 KB)
+0348.226 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-others.zip.tmp: 200 files added (on-disk size: 104.9 KB)
+0348.432 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-others.zip.tmp: 300 files added (on-disk size: 104.9 KB)
+0348.604 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-others.zip.tmp: 400 files added (on-disk size: 104.9 KB)
+0348.753 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-others.zip.tmp: 500 files added (on-disk size: 104.9 KB)
+0348.922 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-others.zip.tmp: 600 files added (on-disk size: 104.9 KB)
+0349.092 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-others.zip.tmp: 700 files added (on-disk size: 104.9 KB)
+0349.243 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-others.zip.tmp: 800 files added (on-disk size: 104.9 KB)
+0349.402 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-others.zip.tmp: 900 files added (on-disk size: 104.9 KB)
+0349.563 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-others.zip.tmp: 1000 files added (on-disk size: 104.9 KB)
+0349.574 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (13.1 MB, 10377 files batched, 1001 (1002) added so far); re-opening (prior size: 104.9 KB)
+0396.912 (0) The time we have been running (396.8) is approaching the resumption interval (378) - increasing resumption interval to 427
+0397.112 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-others.zip.tmp: 1100 files added (on-disk size: 3811.5 KB)
+0397.276 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-others.zip.tmp: 1200 files added (on-disk size: 3811.5 KB)
+0397.473 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-others.zip.tmp: 1300 files added (on-disk size: 3811.5 KB)
+0397.612 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-others.zip.tmp: 1400 files added (on-disk size: 3811.5 KB)
+0397.749 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-others.zip.tmp: 1500 files added (on-disk size: 3811.5 KB)
+0397.904 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-others.zip.tmp: 1600 files added (on-disk size: 3811.5 KB)
+0398.061 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-others.zip.tmp: 1700 files added (on-disk size: 3811.5 KB)
+0398.221 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-others.zip.tmp: 1800 files added (on-disk size: 3811.5 KB)
+0398.381 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-others.zip.tmp: 1900 files added (on-disk size: 3811.5 KB)
+0398.556 (0) Zip: backup_2025-11-10-2117_Double_Grace_Vending_Solution__86455d93f506-others.zip.tmp: 2000 files added (on-disk size: 3811.5 KB)
+0398.571 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (2.3 MB, 10377 files batched, 1001 (2003) added so far); re-opening (prior size: 3811.5 KB)

@@ -1,0 +1,26 @@
+0000.023 () Opened log file at time: Mon, 10 Nov 2025 13:52:20 +0000 on http://localhost:10004
+0000.023 () UpdraftPlus WordPress backup plugin (https://updraftplus.com): 1.25.7 WP: 6.8.3 PHP: 8.2.27 (cgi-fcgi, Windows NT TOBYLING-COMPUT 10.0 build 19045 (Windows 10) AMD64) MySQL: 8.0.35 (max packet size=1073741824) WPLANG: en_US Server: nginx/1.26.1 safe_mode: 0 max_execution_time: 900 memory_limit: 2048M (used: 10.3M | 12M) multisite: N openssl: OpenSSL 3.0.15 3 Sep 2024 mcrypt: N LANG:  WP Proxy: disabled ZipArchive::addFile: Y
+0000.024 () Free space on disk containing Updraft's temporary directory: 20391.1 MB
+0000.158 () Restore setup, now closing connection and starting restore over AJAX.
+0000.017 () Opened log file at time: Mon, 10 Nov 2025 13:52:21 +0000 on http://localhost:10004
+0000.017 () UpdraftPlus WordPress backup plugin (https://updraftplus.com): 1.25.7 WP: 6.8.3 PHP: 8.2.27 (cgi-fcgi, Windows NT TOBYLING-COMPUT 10.0 build 19045 (Windows 10) AMD64) MySQL: 8.0.35 (max packet size=1073741824) WPLANG: az Server: nginx/1.26.1 safe_mode: 0 max_execution_time: 900 memory_limit: 512M (used: 9.3M | 10M) multisite: N openssl: OpenSSL 3.0.15 3 Sep 2024 mcrypt: N LANG:  WP Proxy: disabled ZipArchive::addFile: Y
+0000.018 () Free space on disk containing Updraft's temporary directory: 20391.8 MB
+0000.020 () Ensuring WP_Filesystem is setup for a restore
+0000.025 () WP_Filesystem is setup and ready for a restore
+0000.038 () Restore job started. Entities to restore: themes. Restore options: {"updraft_encryptionphrase":"","updraft_restorer_wpcore_includewpconfig":false,"updraft_incremental_restore_point":-1}
+0000.048 () PHP event: code E_WARNING: mkdir(): File exists (line 558, C:\Users\Tobyling\Local Sites\doublegracewebcom\app\public\wp-admin\includes\class-wp-filesystem-direct.php)
+0000.052 () Will not delete any archives after unpacking them, because there was no cloud storage for this backup
+0000.060 () Entity: themes
+0000.060 () restore_backup(backup_file=backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-themes.zip, type=themes, info=a:3:{s:4:"path";s:76:"C:\Users\Tobyling\Local Sites\doublegracewebcom\app\public/wp-content/themes";s:11:"description";s:6:"Themes";s:20:"singular_description";s:5:"Theme";}, last_one=1)
+0000.060 () Unpacking backup... (backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-themes.zip, 24.5 MB)
+0000.113 () Unzipping backup_2025-11-08-1939_Double_Grace_Vending_Solution__49d8cc12dc8a-themes.zip to C:/Users/Tobyling/Local Sites/doublegracewebcom/app/public/wp-content/upgrade/7f155e7a/ using UpdraftPlus_ZipArchive, starting index 0
+0005.349 () Unzip progress: 965 out of 965 files (29.5 MB, themes/yith-wonder/theme.json)
+0005.352 () Moving old data: filesystem method / updraft_dir is potentially possible
+0005.353 () Moving old data: can potentially use wp_filesystem method / -old
+0005.353 () Moving old data out of the way...
+0005.556 () Top-level entities being moved: digitalgrove, grovetech, index.php
+0005.573 () Moving unpacked backup into place...
+0006.102 () Top-level entities being moved: digitalgrove, grovetech, index.php, twentytwentyfive, twentytwentyfour, twentytwentythree, yith-wonder
+0006.290 () Cleaning up rubbish...
+0006.517 () Restore successful!
+0006.517 () Restore successful

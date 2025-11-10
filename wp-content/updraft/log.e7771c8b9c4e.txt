@@ -1,0 +1,27 @@
+0000.001 (0) Opened log file at time: Fri, 07 Nov 2025 23:00:35 +0000 on http://localhost:10004
+0000.011 (0) UpdraftPlus WordPress backup plugin (https://updraftplus.com): 1.25.7 WP: 6.8.3 PHP: 8.2.27 (cgi-fcgi, Windows NT TOBYLING-COMPUT 10.0 build 19045 (Windows 10) AMD64) MySQL: 8.0.35 (max packet size=1073741824) WPLANG: en_US Server: nginx/1.26.1 safe_mode: 0 max_execution_time: 900 memory_limit: 512M (used: 24.1M | 26M) multisite: N openssl: OpenSSL 3.0.15 3 Sep 2024 mcrypt: N LANG:  WP Proxy: disabled ZipArchive::addFile: Y
+0000.020 (0) Free space on disk containing Updraft's temporary directory: 23287.1 MB
+0000.039 (0) Tasks: Backup files: 1 (schedule: unset) Backup DB: 1 (schedule: unset)
+0000.095 (0) Requesting semaphore lock (fd) (apparently not via scheduler)
+0000.126 (0) Set semaphore last lock (fd) time to 2025-11-07 23:00:35
+0000.135 (0) Semaphore lock (fd) complete
+0000.165 (0) Backup run: resumption=0, nonce=e7771c8b9c4e, file_nonce=e7771c8b9c4e begun at=1762556435 (0s ago), job type=backup
+0000.183 (0) Scheduling a resumption (1) after 300 seconds (1762556735) in case this run gets aborted
+0000.241 (0) Checking if we have a zip executable available
+0000.304 (0) Creation of backups of directories: beginning
+0000.334 (0) Beginning creation of dump of plugins (split every: 400 MB)
+0039.455 (0) Total entities for the zip file: 5498 directories, 25692 files (0 skipped as non-modified), 1814.3 MB
+0039.479 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 2.0 seconds have passed since the last write (0 MB, 1 (1) files added so far); re-opening (prior size: 0 KB)
+0039.811 (0) [Warning] A very large file was encountered: plugins/all-in-one-wp-migration/doublegraceweb-com-20250925-200022-mog7ykgh1wft.wpress (size: 1483.3 Mb)
+0039.825 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 25 MB added on this batch (1483.7 MB, 25692 files batched, 43 (44) added so far); re-opening (prior size: 1117 KB)
+0111.108 (0) A useful amount of data was added after this amount of zip processing: 71.8 s (normalised: 1.2 s, rate: 21160.8 KB/s)
+0111.125 (0) Performance is good - will increase the amount of data we attempt to batch (time=71.800107002258, normalised_time=1.2097850087204, max_time=111.11566996574, data points known=1, old_max_bytes=26214400, new_max_bytes=209715200)
+0111.143 (0) Zip size is at/near split limit (927.8 MB / 400 MB) - bumping index (from: 0)
+0120.768 (0) Creating zip file manifest (backup_2025-11-07-2300_Double_Grace_Vending_Solution__e7771c8b9c4e-plugins.zip.list-temp.tmp)
+0120.779 (0) Successfully created zip file manifest (size: 2275)
+0120.799 (0) User request for abort: backup job will be immediately halted
+0120.816 (0) Decremented the semaphore (fd) by 1
+0120.831 (0) Semaphore (fd) unlocked
+0120.840 (0) There were no errors in the uploads, so the 'resume' event (1) is being unscheduled
+0120.859 (0) No email will/can be sent - the user has not configured an email address.
+0120.871 (0) The backup was aborted by the user
